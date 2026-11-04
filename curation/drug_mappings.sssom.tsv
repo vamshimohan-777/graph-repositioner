@@ -1,0 +1,11 @@
+# Manual drug mention mappings in SSSOM form. These always win over computed mappings.
+# subject_label is the mention, or a research code found inside a mention.
+# object_id is a ChEMBL ID, or gr:non_drug for an intervention that is not a drug.
+# Repeat a subject_label on several rows to map a combination to several drugs.
+subject_label	predicate_id	object_id	mapping_justification	author_label	comment
+zx008	skos:exactMatch	CHEMBL87493	semapv:ManualMappingCuration	seed	Zogenix code for fenfluramine
+e2020	skos:exactMatch	CHEMBL502	semapv:ManualMappingCuration	seed	Eisai code for donepezil
+kp415	skos:exactMatch	CHEMBL4301162	semapv:ManualMappingCuration	seed	KemPharm code for serdexmethylphenidate
+5-fu	skos:exactMatch	CHEMBL185	semapv:ManualMappingCuration	seed	Abbreviation for fluorouracil; synonym lists also name other drugs
+5-fluorouracil	skos:exactMatch	CHEMBL185	semapv:ManualMappingCuration	seed	Fluorouracil; synonym lists also name other drugs
+5-fluorouracil (5-fu)	skos:exactMatch	CHEMBL185	semapv:ManualMappingCuration	seed	Fluorouracil; synonym lists also name other drugs

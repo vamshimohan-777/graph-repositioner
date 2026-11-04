@@ -1,0 +1,190 @@
+# The pipeline as DVC stages. Run with: dvc repro
+#
+# gr must be on PATH: activate the virtual environment first, or use: uv run dvc repro
+# Paths are relative to the repository. If GR_DATA_ROOT points elsewhere, link it first: ln -s "$GR_DATA_ROOT" data
+#
+# Outputs use cache: false. DVC tracks their hashes so it knows what to rebuild, but does not keep a second copy.
+# The workstation has limited disk, and every output can be rebuilt from pinned sources.
+#
+# No stage here touches a sealed window. Opening one is a deliberate, logged act after the Gate 4 freeze:
+#   gr eval --task E1 --unseal --fold sealed_2021_on
+# No stage spends money either. gr resolve llm needs --yes and is left for a person to run.
+stages:
+  snapshot:
+    cmd: gr snapshot all
+    deps:
+      - configs/sources.yaml
+    outs:
+      - data/raw:
+          cache: false
+          persist: true
+
+  ingest:
+    cmd: gr ingest all
+    deps:
+      - data/raw
+      - configs/graph.yaml
+      - src/repositioner/ingest
+    outs:
+      - data/staged:
+          cache: false
+
+  resolve:
+    # PubChem lookups are free, and their links feed a second pass over the drug cascade.
+    cmd: gr resolve drugs && gr resolve pubchem && gr resolve drugs && gr resolve conditions
+    deps:
+      - data/staged
+      - curation/drug_mappings.sssom.tsv
+      - curation/condition_mappings.sssom.tsv
+      - curation/condition_roles.csv
+      - configs/scope_ndd.yaml
+      - src/repositioner/resolve
+    outs:
+      - data/resolved:
+          cache: false
+          persist: true
+
+  evidence:
+    cmd: gr evidence build && gr validate
+    deps:
+      - data/resolved
+      - data/staged
+      - curation/ndd_truth.csv
+      - curation/gene_direction.csv
+      - curation/frozen_gene_lists
+      - configs/gene_sets.yaml
+      - configs/graph.yaml
+      - src/repositioner/trials
+      - src/repositioner/biology
+      - src/repositioner/graph
+    outs:
+      - data/trials/trial_evidence.parquet:
+          cache: false
+      - data/biology:
+          cache: false
+      - data/labels:
+          cache: false
+      - data/ledger:
+          cache: false
+
+  text:
+    cmd: gr evidence text
+    deps:
+      - data/trials/trial_evidence.parquet
+      - data/staged/ctgov
+      - src/repositioner/trials/text.py
+    outs:
+      - data/trials/text_counts.npz:
+          cache: false
+      - data/trials/text_docs.parquet:
+          cache: false
+      - data/trials/text_vocab.json:
+          cache: false
+      - data/eval/stop_text_agreement.json:
+          cache: false
+
+  selftest:
+    cmd: gr eval --task selftest
+    deps:
+      - data/ledger
+      - data/trials/trial_evidence.parquet
+      - src/repositioner/evaluate
+    outs:
+      - data/eval/selftest.json:
+          cache: false
+
+  entry:
+    cmd: gr eval --task E1
+    deps:
+      - data/eval/selftest.json
+      - configs/eval.yaml
+      - configs/models.yaml
+      - src/repositioner/models
+    outs:
+      - data/eval/E1.json:
+          cache: false
+
+  success:
+    cmd: gr eval --task E2
+    deps:
+      - data/eval/selftest.json
+      - configs/eval.yaml
+      - configs/models.yaml
+      - src/repositioner/models
+    outs:
+      - data/eval/E2.json:
+          cache: false
+
+  pilot_replication:
+    cmd: gr eval --task PILOT
+    deps:
+      - data/eval/selftest.json
+      - configs/eval.yaml
+      - src/repositioner/evaluate
+    outs:
+      - data/eval/PILOT.json:
+          cache: false
+
+  positive_control:
+    cmd: gr eval --task CONTROL
+    deps:
+      - data/eval/selftest.json
+      - configs/eval.yaml
+      - src/repositioner/evaluate
+    outs:
+      - data/eval/CONTROL.json:
+          cache: false
+
+  edge_semantics:
+    cmd: gr eval --task H2
+    deps:
+      - data/eval/selftest.json
+      - configs/eval.yaml
+      - src/repositioner/models
+    outs:
+      - data/eval/H2.json:
+          cache: false
+
+  truth:
+    # Adjudicated rows only. With none adjudicated this writes a report saying so.
+    cmd: gr eval --task E4
+    deps:
+      - data/eval/selftest.json
+      - data/labels
+      - src/repositioner/models
+    outs:
+      - data/eval/E4.json:
+          cache: false
+
+  text_ablation:
+    cmd: gr eval --task TXT
+    deps:
+      - data/eval/selftest.json
+      - data/trials/text_counts.npz
+      - src/repositioner/models
+    outs:
+      - data/eval/TXT.json:
+          cache: false
+
+  robustness:
+    cmd: gr eval --task robustness
+    deps:
+      - data/eval/selftest.json
+      - configs/gene_sets.yaml
+      - curation/frozen_gene_lists
+      - src/repositioner/models
+    outs:
+      - data/eval/robustness.json:
+          cache: false
+
+  release:
+    cmd: gr release build 2027.1
+    deps:
+      - data/eval/E1.json
+      - data/eval/E2.json
+      - configs/models.yaml
+      - src/repositioner/serve
+      - src/repositioner/overlay
+    outs:
+      - data/releases/2027.1:
+          cache: false

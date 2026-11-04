@@ -1,0 +1,60 @@
+[project]
+name = "graph-repositioner"
+version = "0.1.0"
+description = "Clinical-trials graph repositioner for neurodevelopmental disorders. Research use only."
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "duckdb>=2.0",
+    "numpy>=2.0",
+    "pandera[polars]>=0.20",
+    "polars>=1.0",
+    "pyarrow>=15",
+    "pydantic>=2.5",
+    "pyyaml>=6",
+    "scipy>=1.12",
+    "typer>=0.12",
+]
+
+[project.optional-dependencies]
+# Knowledge-graph embeddings, the gated GNN and the support ranker.
+ml = ["lightgbm>=4.3", "pykeen>=1.10", "torch>=2.2"]
+gnn = ["torch-geometric>=2.5"]
+# Sentence embeddings of trial text. TF-IDF needs nothing extra.
+text = ["sentence-transformers>=3.0"]
+# InChIKey-independent chemistry: CNS estimates and drug similarity.
+chem = ["rdkit>=2024.3"]
+# LLM adjudication of unresolved drug strings. Optional, and costs money to run.
+llm = ["anthropic>=0.50"]
+serve = ["fastapi>=0.110", "httpx>=0.27", "streamlit>=1.30", "uvicorn>=0.27"]
+track = ["mlflow>=2.10"]
+dev = ["dvc>=3.40", "httpx>=0.27", "pytest>=8", "ruff>=0.4"]
+
+[project.scripts]
+gr = "repositioner.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/repositioner"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "ml: needs the optional torch, pykeen or lightgbm dependencies",
+    "gnn: needs the optional torch-geometric dependency",
+    "chem: needs the optional rdkit dependency",
+    "serve: needs the optional fastapi and streamlit dependencies",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "UP", "W"]
+ignore = ["B008", "E501"]

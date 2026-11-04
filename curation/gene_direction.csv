@@ -1,0 +1,2 @@
+gene_symbol,scope,mechanism,citation,curator,date,status,comment
+SCN2A,ASD,LoF,"Sanders SJ et al. Progress in understanding and treating SCN2A-mediated disorders. Trends Neurosci 2018;41:442-456",seed,2018-07-01,seed_needs_adjudication,"Loss of function in ASD and ID; gain of function in early infantile epilepsy, so direction differs by disease"

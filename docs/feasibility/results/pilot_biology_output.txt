@@ -1,0 +1,68 @@
+A. curated seeds (score >= 0.5) reconstructed by year
+group              2012   2014   2016   2018   2020   2022   2024   2026
+ASD                  18     20     25     40     88    161    195    199
+ADHD                  1      2      3     10     39    183    208    209
+ID                   74    117    191    266    430    506    534    572
+GDD                  25     43     66    137    211    268    274    279
+Tourette              2      2      2      2     15     15     15     15
+FragileX              1      1      4      4      5      5      5      5
+Rett                  2      2      5      6      6      6      6      6
+Angelman              1      3      3      3      5      6      6      6
+PhelanMcDermid        1      1      1      1      1      1      1      1
+PraderWilli           1      3      3      3      4      4      5      6
+Down                  1      1      1      2      2      3      3      3
+TSC                   3      3      3      3      3      3      3      4
+Dravet                5      6      6      7      7      7      7      9
+LGS                   1      4      5      6      8      8      8     10
+CDKL5                 1      1      1      1      1      2      3      4
+22q11                 1      1      4      4      4      4      5      5
+Williams              0      0      0      0      1      1      1      2
+
+curated graph genes=16251 edges=207278; STRING>=0.7 genes=15839 edges=229157
+
+B. entry backtest (as-of seeds). AUROC all drugs | AUROC within mechanism-annotated drugs | AP all
+    T group        cand pos posM seed | AUROC       POP       CF   DIRECT PROP_CUR PROP_STR | within-MoA    DIRECT PROP_CUR PROP_STR | hits@100 POP/CF/DIRECT/PROP_CUR/PROP_STR
+ 2016 ASD          5756  53   42   25 |           0.880    0.935    0.570    0.637    0.697 |                0.580    0.504    0.671 | 11/17/1/1/6
+ 2016 ADHD         5770  16    7    3 |           0.688    0.823    0.433    0.424    0.473 |                0.376    0.383    0.682 | 2/5/0/0/0
+ 2016 ID           5833  10    9  191 |           0.836    0.857    0.618    0.721    0.789 |                0.587    0.554    0.694 | 0/2/1/1/1
+ 2016 Tourette     5813   7    4    2 |           0.847    0.940    0.778    0.509    0.708 |                0.672    0.172    0.824 | 0/3/2/0/0
+ 2016 FragileX     5821  12   10    4 |           0.727    0.901    0.567    0.701    0.798 |                0.540    0.575    0.792 | 1/3/0/1/1
+ 2016 Rett         5830   7    6    5 |           0.757    0.895    0.333    0.723    0.741 |                0.309    0.633    0.673 | 2/2/0/0/1
+ 2016 PraderWilli  5830   8    6    3 |           0.661    0.871    0.535    0.537    0.674 |                0.529    0.297    0.641 | 0/1/0/0/0
+ 2016 Down         5832  10   10    1 |           0.947    0.934    0.576    0.794    0.769 |                0.579    0.610    0.585 | 4/5/0/3/4
+ 2016 TSC          5835   5    4    3 |           0.512    0.601    0.587    0.787    0.718 |                0.487    0.750    0.585 | 1/1/0/0/0
+ 2018 ASD          6330  41   33   40 |           0.906    0.945    0.493    0.652    0.700 |                0.478    0.498    0.669 | 8/13/3/2/2
+ 2018 ADHD         6348  10    4   10 |           0.728    0.894    0.489    0.418    0.504 |                0.468    0.348    0.764 | 1/3/1/0/0
+ 2018 ID           6419  10    9  266 |           0.845    0.859    0.489    0.700    0.789 |                0.492    0.531    0.727 | 0/2/1/0/0
+ 2018 FragileX     6402   8    6    4 |           0.724    0.867    0.501    0.702    0.747 |                0.517    0.730    0.846 | 0/1/0/0/1
+ 2018 Rett         6415   7    6    6 |           0.817    0.940    0.524    0.758    0.788 |                0.568    0.730    0.797 | 2/2/0/0/0
+ 2018 PraderWilli  6413   5    3    3 |           0.497    0.824    0.319    0.441    0.540 |                0.260    0.214    0.536 | 0/0/0/0/0
+ 2018 Down         6417   9    9    2 |           0.951    0.945    0.499    0.817    0.800 |                0.500    0.641    0.607 | 2/3/0/3/1
+ 2020 ASD          6867  30   26   88 |           0.914    0.952    0.555    0.722    0.787 |                0.560    0.575    0.742 | 7/12/2/2/3
+ 2020 ADHD         6894   7    4   39 |           0.755    0.921    0.597    0.690    0.717 |                0.486    0.820    0.912 | 1/2/1/1/1
+ 2020 ID           6964   6    5  430 |           0.940    0.972    0.478    0.674    0.756 |                0.427    0.455    0.657 | 1/3/0/0/0
+ 2020 FragileX     6951   8    6    5 |           0.750    0.871    0.645    0.736    0.779 |                0.643    0.731    0.848 | 0/1/0/0/1
+ 2020 Down         6964   7    7    2 |           0.956    0.946    0.523    0.879    0.851 |                0.530    0.749    0.691 | 2/2/1/3/1
+ 2022 ASD          7263  24   21  161 |           0.927    0.965    0.514    0.710    0.772 |                0.554    0.562    0.717 | 6/11/1/2/2
+ 2022 Down         7367   7    7    3 |           0.958    0.950    0.488    0.892    0.904 |                0.483    0.766    0.791 | 2/2/0/0/1
+
+macro averages
+  T=2016 groups=9 pos=128 :: POP: AUROC 0.762 moaAUROC 0.771 AP 0.0195 | CF: AUROC 0.862 moaAUROC 0.861 AP 0.0538 | DIRECT: AUROC 0.555 moaAUROC 0.518 AP 0.0057 | PROP_CUR: AUROC 0.648 moaAUROC 0.498 AP 0.0079 | PROP_STR: AUROC 0.707 moaAUROC 0.683 AP 0.0121
+  T=2018 groups=7 pos=90 :: POP: AUROC 0.781 moaAUROC 0.797 AP 0.0180 | CF: AUROC 0.896 moaAUROC 0.894 AP 0.0580 | DIRECT: AUROC 0.473 moaAUROC 0.469 AP 0.0048 | PROP_CUR: AUROC 0.641 moaAUROC 0.527 AP 0.0069 | PROP_STR: AUROC 0.695 moaAUROC 0.707 AP 0.0107
+  T=2020 groups=5 pos=58 :: POP: AUROC 0.863 moaAUROC 0.849 AP 0.0213 | CF: AUROC 0.932 moaAUROC 0.919 AP 0.0534 | DIRECT: AUROC 0.559 moaAUROC 0.529 AP 0.0043 | PROP_CUR: AUROC 0.740 moaAUROC 0.666 AP 0.0121 | PROP_STR: AUROC 0.778 moaAUROC 0.770 AP 0.0141
+  T=2022 groups=2 pos=31 :: POP: AUROC 0.942 moaAUROC 0.911 AP 0.0446 | CF: AUROC 0.957 moaAUROC 0.932 AP 0.0776 | DIRECT: AUROC 0.501 moaAUROC 0.518 AP 0.0038 | PROP_CUR: AUROC 0.801 moaAUROC 0.664 AP 0.0105 | PROP_STR: AUROC 0.838 moaAUROC 0.754 AP 0.0144
+
+C. approval among repurposing-type pairs
+  first-indication-type (pop=0): n=3604 approved=785 RR(support>=.5)={'sup': '220/577', 'nosup': '565/3027', 'rr': 2.04, 'lo': 1.8, 'hi': 2.32} AUROC={'gen': 0.58, 'pop': 0.5, 'cf': 0.5}
+  repurposing-type all: n=28988 approved=2015 RR(support>=.5)={'sup': '273/1296', 'nosup': '1742/27692', 'rr': 3.35, 'lo': 2.99, 'hi': 3.76} AUROC={'gen': 0.559, 'pop': 0.342, 'cf': 0.371}
+  repurposing-type non-oncology: n=15582 approved=1577 RR(support>=.5)={'sup': '238/914', 'nosup': '1339/14668', 'rr': 2.85, 'lo': 2.53, 'hi': 3.22} AUROC={'gen': 0.559, 'pop': 0.352, 'cf': 0.424}
+  repurposing-type neuro+psychiatric: n=4670 approved=308 RR(support>=.5)={'sup': '52/234', 'nosup': '256/4436', 'rr': 3.85, 'lo': 2.95, 'hi': 5.03} AUROC={'gen': 0.575, 'pop': 0.313, 'cf': 0.395}
+  repurposing-type psychiatric: n=1581 approved=117 RR(support>=.5)={'sup': '30/145', 'nosup': '87/1436', 'rr': 3.41, 'lo': 2.34, 'hi': 4.98} AUROC={'gen': 0.574, 'pop': 0.304, 'cf': 0.4}
+  calendar-adjusted, first trial 2005-2015, POP and CF ranked within start year:
+  cohort all: n=12202 approved=941 RR(support>=.5)={'sup': '136/608', 'nosup': '805/11594', 'rr': 3.22, 'lo': 2.74, 'hi': 3.79} AUROC={'gen': 0.558, 'pop_pct': 0.374, 'cf_pct': 0.435}
+  cohort non-oncology: n=7135 approved=750 RR(support>=.5)={'sup': '116/393', 'nosup': '634/6742', 'rr': 3.14, 'lo': 2.65, 'hi': 3.72} AUROC={'gen': 0.56, 'pop_pct': 0.384, 'cf_pct': 0.5}
+  cohort neuro+psychiatric: n=2143 approved=138 RR(support>=.5)={'sup': '24/100', 'nosup': '114/2043', 'rr': 4.3, 'lo': 2.91, 'hi': 6.36} AUROC={'gen': 0.578, 'pop_pct': 0.352, 'cf_pct': 0.451}
+  propagation runs on neuro+psychiatric diseases with seeds: 278 of 461
+  diseases with seeds: pairs=3677 approved=262 pooled AUROC direct=0.585 propagated=0.569; within-disease mean AUROC over 66 diseases direct=0.549 propagated=0.554
+  no-direct-support pairs, curated: n=3443 approved=210 top-decile 26/345 vs rest 184/3098 RR=1.27 [0.85,1.88] pooled AUROC=0.495 within-disease AUROC=0.494 over 62 diseases
+  no-direct-support pairs, string: n=3391 approved=210 top-decile 33/340 vs rest 177/3051 RR=1.67 [1.17,2.38] pooled AUROC=0.563 within-disease AUROC=0.553 over 62 diseases

@@ -1,0 +1,15 @@
+association columns: ['diseaseId', 'targetId', 'aggregationType', 'aggregationValue', 'associationScore', 'evidenceCount', 'timeseries', 'currentNovelty']
+datasources: [('impc', 3498650), ('europepmc', 2442941), ('gwas_credible_sets', 1107646), ('expression_atlas', 168029), ('clinical_precedence', 106998), ('cancer_gene_census', 91572), ('eva', 39247), ('genomics_england', 12183), ('crispr_screen', 10951), ('gene_burden', 8856), ('orphanet', 6681), ('uniprot_literature', 6284), ('uniprot_variants', 4899), ('gene2phenotype', 4745), ('clingen', 3958), ('reactome', 2930), ('intogen', 2595), ('eva_somatic', 2315), ('crispr', 517), ('cancer_biomarkers', 469)]
+diseases with direct genetic evidence: 21067
+labelled pairs: approved 2800 unapproved 29792
+
+STRATA (all features as-of first trial except genetic support)
+  all: n=32592 approved=2800 | support(>=.5) 493/1873 vs 2307/30719 RR=3.50 [3.22,3.82] | AUROC gen=0.575 pop=0.304 cf=0.331 | OR/SD {'gen': 1.292, 'logpop': 0.609, 'logcf': 0.796} CI {'gen': [1.214, 1.363], 'logpop': [0.557, 0.675], 'logcf': [0.712, 0.89]}
+  non-oncology: n=17988 approved=2191 | support(>=.5) 418/1331 vs 1773/16657 RR=2.95 [2.69,3.23] | AUROC gen=0.575 pop=0.322 cf=0.378 | OR/SD {'gen': 1.303, 'logpop': 0.489, 'logcf': 1.201} CI {'gen': [1.211, 1.392], 'logpop': [0.414, 0.544], 'logcf': [1.031, 1.379]}
+  neuro+psychiatric: n=5330 approved=459 | support(>=.5) 103/342 vs 356/4988 RR=4.22 [3.49,5.10] | AUROC gen=0.595 pop=0.275 cf=0.338 | OR/SD {'gen': 1.353, 'logpop': 0.43, 'logcf': 1.13} CI {'gen': [1.185, 1.485], 'logpop': [0.353, 0.518], 'logcf': [0.889, 1.495]}
+  psychiatric: n=1883 approved=172 | support(>=.5) 61/211 vs 111/1672 RR=4.35 [3.30,5.75] | AUROC gen=0.616 pop=0.298 cf=0.357 | OR/SD {'gen': 1.522, 'logpop': 0.344, 'logcf': 1.643} CI {'gen': [1.091, 1.986], 'logpop': [0.229, 0.493], 'logcf': [1.107, 2.6]}
+
+SENSITIVITY: drug's first registered trial in 2005 or later, so trial history covers its development
+  new-drugs:all: n=11139 approved=833 | support(>=.5) 200/895 vs 633/10244 RR=3.62 [3.13,4.17] | AUROC gen=0.602 pop=0.280 cf=0.308 | OR/SD {'gen': 1.366, 'logpop': 0.341, 'logcf': 1.336} CI {'gen': [1.276, 1.496], 'logpop': [0.247, 0.445], 'logcf': [0.969, 1.869]}
+  new-drugs:non-oncology: n=4862 approved=562 | support(>=.5) 155/561 vs 407/4301 RR=2.92 [2.48,3.44] | AUROC gen=0.607 pop=0.351 cf=0.400 | OR/SD {'gen': 1.458, 'logpop': 0.327, 'logcf': 1.907} CI {'gen': [1.316, 1.586], 'logpop': [0.238, 0.415], 'logcf': [1.46, 2.538]}
+  new-drugs:neuro+psychiatric: n=1384 approved=117 | support(>=.5) 34/123 vs 83/1261 RR=4.20 [2.95,5.98] | AUROC gen=0.619 pop=0.311 cf=0.332 | OR/SD {'gen': 1.465, 'logpop': 0.487, 'logcf': 1.011} CI {'gen': [1.186, 1.728], 'logpop': [0.288, 0.783], 'logcf': [0.532, 1.826]}

@@ -1,0 +1,80 @@
+# Evaluation design. See docs/ARCHITECTURE.md section 7 and docs/IMPLEMENTATION_PLAN.md.
+#
+# Windows do not overlap, and tuning never touches a sealed window. The feasibility probe already
+# computed floor and propagation numbers on post-2020 data for planning, and the pre-registration
+# must say so.
+
+entry_folds:
+  - {name: dev_2015_2016, train_through: 2014-12-31, test_start: 2015-01-01, test_end: 2016-12-31, sealed: false}
+  - {name: dev_2017_2018, train_through: 2016-12-31, test_start: 2017-01-01, test_end: 2018-12-31, sealed: false}
+  - {name: dev_2019_2020, train_through: 2018-12-31, test_start: 2019-01-01, test_end: 2020-12-31, sealed: false}
+  # Two-year windows leave only one or two groups with 5 positives. This one spans the same years, so more groups qualify.
+  # It overlaps the three above, so it is reported alone and never pooled with them. It stops before the sealed window.
+  - {name: dev_long_2015_2020, train_through: 2014-12-31, test_start: 2015-01-01, test_end: 2020-12-31, sealed: false, pooled: false}
+  - {name: sealed_2021_on, train_through: 2020-12-31, test_start: 2021-01-01, test_end: null, sealed: true}
+
+success_cohorts:
+  - {name: dev_2005_2012, first_trial_from: 2005, first_trial_to: 2012, sealed: false}
+  - {name: sealed_2013_2018, first_trial_from: 2013, first_trial_to: 2018, sealed: true}
+
+# Approval labels count only if a report comes from one of these. ATC-class and registry-only records do not.
+regulator_sources:
+  - FDA
+  - EMA Human Drugs
+  - EMA
+  - PMDA
+  - DailyMed
+  - Health Canada
+  - MHRA
+  - TGA
+  - MEDSAFE
+  - HPRA
+
+late_stages: [PHASE_2, PHASE_2_3, PHASE_3, PREAPPROVAL]
+
+metrics:
+  hits_at: [25, 50, 100, 250]
+  enrichment_fraction: 0.01
+  bootstrap_samples: 200
+  seed: 17
+  min_positives_per_group: 5
+  # Propagation is slow across thousands of diseases, so E2 and E3 restrict it to these areas.
+  success_strata:
+    all: []
+    non_oncology: ["!cancer or benign tumor"]
+    neuro_psychiatric: ["nervous system disorder", "psychiatric disorder"]
+
+# Measured in the feasibility probe. Reports print these next to every AUROC.
+floors:
+  # The pilot's windows ran open-ended, into what is now sealed. The nearest fair check is the long development window
+  # against the pilot's earliest cutoff, T=2016. An exact repeat would need the sealed window.
+  entry_popularity_auroc_t2016: 0.762
+  entry_popularity_ap_t2016: 0.0195
+  entry_cf_auroc_t2016: 0.862
+  entry_cf_ap_t2016: 0.0538
+  entry_popularity_auroc_t2018: 0.781
+  entry_popularity_ap_t2018: 0.0181
+  entry_cf_auroc_t2018: 0.896
+  entry_cf_ap_t2018: 0.0580
+  success_direct_rr_min: 3.14
+  success_direct_rr_max: 4.30
+  coverage_curated_rr_not_asof: 1.27
+  disease_blind_popularity_auroc: 0.796
+
+gates:
+  g1:
+    drug_precision_ndd: 0.97
+    drug_recall_ndd: 0.90
+    drug_precision_global: 0.95
+    condition_precision_ndd: 0.97
+    arm_role_agreement: 0.95
+    explained_disagreements: 50
+  g2:
+    shuffled_auroc_tolerance: 0.02
+    floor_auroc_tolerance: 0.03
+    direct_rr_low: 2.65
+    direct_rr_high: 6.36
+  g3:
+    coverage_rr: 1.5
+    coverage_ci_low: 1.0
+    discrimination_gain: 0.03

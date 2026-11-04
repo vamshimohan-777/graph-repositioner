@@ -1,0 +1,69 @@
+# How evidence becomes a graph. See docs/ARCHITECTURE.md sections 5 and 6.
+
+association:
+  # Human genetic evidence. Only these may act as disease gene seeds.
+  seed_sources:
+    - gene2phenotype
+    - genomics_england
+    - orphanet
+    - clingen
+    - eva
+    - uniprot_variants
+    - uniprot_literature
+    - gene_burden
+    - gwas_credible_sets
+    - gencc
+    - sysndd
+  # Added to the seeds only under the academic profile, because their licences do not allow more.
+  academic_seed_sources: [sfari, disgenet]
+  # Trial evidence recycled as a gene-disease score. Held in the ledger as trial_derived.
+  trial_derived_sources: [clinical_precedence]
+  # Literature co-mention, which drug papers can feed. Excluded from the ledger.
+  literature_sources: [europepmc]
+  # Mouse and expression evidence, evaluated alone and never used as seeds.
+  separate_sources: [impc, expression_atlas]
+  seed_threshold: 0.5
+  # Open Targets harmonic score weights, used to recompute a clean overall score.
+  source_weights:
+    europepmc: 0.2
+    expression_atlas: 0.2
+    impc: 0.2
+    ot_crispr_validation: 0.5
+    ot_crispr: 0.5
+    cancer_biomarkers: 0.5
+  # Curated validity classes mapped onto the association score scale.
+  gencc_scores: {Definitive: 1.0, Strong: 0.9, Moderate: 0.7}
+  sysndd_scores: {Definitive: 1.0, Moderate: 0.7}
+
+trials:
+  # Purposes that may feed the graph. Others are stored but excluded.
+  graph_purposes: [TREATMENT, PREVENTION, SUPPORTIVE_CARE]
+  intervention_types: [DRUG, BIOLOGICAL, GENETIC, COMBINATION_PRODUCT]
+  include_supplements: false
+  # Arm roles that count as the drug being tested. Comparator-only mentions do not.
+  hypothesis_roles: [experimental, other, unknown]
+
+targets:
+  potent_pchembl: 6.5
+  # Only curated mechanisms count as direct support; tiers 2 and 3 feed lower support tiers.
+  direct_support_tiers: [1]
+
+networks:
+  default: string_physical
+  string_channels: [experimental, database]
+  string_min_score: 0.4
+  intact_min_score: 0.42
+  curated_sources: [intact, reactome, signor]
+  disallowed_channels: [textmining]
+
+as_of:
+  # Sources allowed to use their earliest staged version when none predates the cutoff.
+  # STRING before 2019 and mechanisms before 2022 have no usable release, so those folds rely on this.
+  # Every use is recorded on the graph and reported as an L5 warning, and must be disclosed.
+  version_fallback_allowed: [opentargets_mechanism, chembl, drugcentral, string, opentargets]
+
+small_seed:
+  min_seeds: 5
+  borrow_weight: 0.5
+  borrow_top_k: 5
+  min_phenotype_similarity: 0.2

@@ -1,0 +1,60 @@
+group           seeds drugT dirKnown candPairs  concord  DISCORD mixedDir  unknown
+ASD               199    30        4       315        4       29        0      282
+   discordant, approved examples: [('AMANTADINE', ['GRIN2A', 'GRIN2B']), ('FELBAMATE', ['GRIN2A', 'GRIN2B']), ('IPRONIAZID', ['MAOA']), ('ISOCARBOXAZID', ['MAOA']), ('MEBANAZINE', ['MAOA']), ('MINAPRINE', ['DRD2', 'MAOA']), ('MOCLOBEMIDE', ['MAOA']), ('NIALAMIDE', ['MAOA']), ('ORPHENADRINE', ['GRIN2A', 'GRIN2B', 'SCN1A']), ('PARGYLINE', ['MAOA']), ('PHENELZINE', ['MAOA']), ('PHENOXYPROPAZINE', ['MAOA']), ('TOLOXATONE', ['MAOA']), ('TRANYLCYPROMINE', ['MAOA'])]
+   concordant, approved examples: [('PROXIBARBAL', ['MAOA'])]
+ADHD              209    24        1       338        3       15        0      320
+ID                572    82       19       569       12       67        0      490
+GDD               280    43        8       351        3       33        0      315
+Tourette           15     4        0       119        0        0        0      119
+FragileX            5     0        0         0        0        0        0        0
+   discordant, approved examples: []
+   concordant, approved examples: []
+Rett                6     2        0         7        0        0        0        7
+   discordant, approved examples: []
+   concordant, approved examples: []
+Angelman            7     1        0        62        0        0        0       62
+PhelanMcDermid      1     0        0         0        0        0        0        0
+PraderWilli         6     0        0         0        0        0        0        0
+Down                4     1        0         7        0        0        0        7
+TSC                 4     1        0         3        0        0        0        3
+Dravet              9     4        0       115        0        0        0      115
+   discordant, approved examples: []
+   concordant, approved examples: []
+LGS                10     4        0       123        0        0        0      123
+CDKL5               4     2        0        14        0        0        0       14
+22q11               5     0        0         0        0        0        0        0
+Williams            2     1        0         1        0        0        0        1
+
+ASD seed genes that have drug targets, with direction evidence
+  SCN2A      score=0.76 asd_dir=[] ndd_dir=[] drugs=53 neg=53 pos=0 other=0
+  CACNA1C    score=0.71 asd_dir=[] ndd_dir=[] drugs=33 neg=28 pos=0 other=5
+  NR3C2      score=0.70 asd_dir=[] ndd_dir=[] drugs=17 neg=13 pos=3 other=1
+  DRD2       score=0.69 asd_dir=[] ndd_dir=[] drugs=84 neg=59 pos=20 other=5
+  SCN1A      score=0.69 asd_dir=[] ndd_dir=[] drugs=52 neg=52 pos=0 other=0
+  GRIN2B     score=0.67 asd_dir=[] ndd_dir=['LoF'] drugs=24 neg=21 pos=3 other=0
+  GRM3       score=0.66 asd_dir=[] ndd_dir=[] drugs=4 neg=0 pos=3 other=1
+  GRIN2A     score=0.62 asd_dir=[] ndd_dir=['LoF'] drugs=21 neg=18 pos=3 other=0
+  RPL10      score=0.61 asd_dir=[] ndd_dir=[] drugs=9 neg=7 pos=0 other=2
+  DNMT3A     score=0.57 asd_dir=[] ndd_dir=[] drugs=2 neg=2 pos=0 other=0
+  CDK13      score=0.56 asd_dir=[] ndd_dir=[] drugs=4 neg=4 pos=0 other=0
+  DYRK1A     score=0.56 asd_dir=[] ndd_dir=['LoF'] drugs=1 neg=1 pos=0 other=0
+  MAP2K1     score=0.56 asd_dir=[] ndd_dir=[] drugs=17 neg=17 pos=0 other=0
+  CACNA1I    score=0.55 asd_dir=[] ndd_dir=[] drugs=17 neg=11 pos=0 other=6
+  GRM5       score=0.55 asd_dir=[] ndd_dir=[] drugs=9 neg=4 pos=0 other=5
+  SLC9A3     score=0.55 asd_dir=[] ndd_dir=[] drugs=2 neg=2 pos=0 other=0
+  RPS6KA2    score=0.55 asd_dir=[] ndd_dir=[] drugs=1 neg=1 pos=0 other=0
+  RPE65      score=0.55 asd_dir=[] ndd_dir=[] drugs=2 neg=1 pos=1 other=0
+  KCNS3      score=0.55 asd_dir=[] ndd_dir=[] drugs=5 neg=5 pos=0 other=0
+  SRD5A3     score=0.55 asd_dir=[] ndd_dir=[] drugs=2 neg=2 pos=0 other=0
+  TOP1       score=0.55 asd_dir=[] ndd_dir=[] drugs=24 neg=23 pos=1 other=0
+  MAOA       score=0.55 asd_dir=[] ndd_dir=['LoF'] drugs=13 neg=12 pos=1 other=0
+  CHRNA1     score=0.55 asd_dir=[] ndd_dir=[] drugs=14 neg=12 pos=2 other=0
+  LAMB1      score=0.55 asd_dir=[] ndd_dir=[] drugs=1 neg=0 pos=0 other=1
+  KCNK9      score=0.55 asd_dir=[] ndd_dir=[] drugs=6 neg=1 pos=5 other=0
+  ACACB      score=0.55 asd_dir=[] ndd_dir=[] drugs=4 neg=4 pos=0 other=0
+  KMT2A      score=0.51 asd_dir=[] ndd_dir=[] drugs=1 neg=1 pos=0 other=0
+  KCNB1      score=0.50 asd_dir=[] ndd_dir=[] drugs=5 neg=5 pos=0 other=0
+  DPYD       score=0.50 asd_dir=[] ndd_dir=[] drugs=2 neg=2 pos=0 other=0
+  CACNB2     score=0.50 asd_dir=[] ndd_dir=[] drugs=9 neg=4 pos=0 other=5
+
+totals across groups (a drug can count once per group): {'cand': 2024, 'conc': 22, 'disc': 144, 'mixed': 0, 'unk': 1858}

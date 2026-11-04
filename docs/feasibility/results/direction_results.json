@@ -1,0 +1,125 @@
+{
+ "ASD": {
+  "seeds": 199,
+  "with_drug": 30,
+  "dir_known": 4,
+  "cand": 315,
+  "unk": 282,
+  "disc": 29,
+  "conc": 4
+ },
+ "ADHD": {
+  "seeds": 209,
+  "with_drug": 24,
+  "dir_known": 1,
+  "cand": 338,
+  "unk": 320,
+  "disc": 15,
+  "conc": 3
+ },
+ "ID": {
+  "seeds": 572,
+  "with_drug": 82,
+  "dir_known": 19,
+  "cand": 569,
+  "unk": 490,
+  "disc": 67,
+  "conc": 12
+ },
+ "GDD": {
+  "seeds": 280,
+  "with_drug": 43,
+  "dir_known": 8,
+  "cand": 351,
+  "unk": 315,
+  "disc": 33,
+  "conc": 3
+ },
+ "Tourette": {
+  "seeds": 15,
+  "with_drug": 4,
+  "dir_known": 0,
+  "cand": 119,
+  "unk": 119
+ },
+ "FragileX": {
+  "seeds": 5,
+  "with_drug": 0,
+  "dir_known": 0,
+  "cand": 0
+ },
+ "Rett": {
+  "seeds": 6,
+  "with_drug": 2,
+  "dir_known": 0,
+  "cand": 7,
+  "unk": 7
+ },
+ "Angelman": {
+  "seeds": 7,
+  "with_drug": 1,
+  "dir_known": 0,
+  "cand": 62,
+  "unk": 62
+ },
+ "PhelanMcDermid": {
+  "seeds": 1,
+  "with_drug": 0,
+  "dir_known": 0,
+  "cand": 0
+ },
+ "PraderWilli": {
+  "seeds": 6,
+  "with_drug": 0,
+  "dir_known": 0,
+  "cand": 0
+ },
+ "Down": {
+  "seeds": 4,
+  "with_drug": 1,
+  "dir_known": 0,
+  "cand": 7,
+  "unk": 7
+ },
+ "TSC": {
+  "seeds": 4,
+  "with_drug": 1,
+  "dir_known": 0,
+  "cand": 3,
+  "unk": 3
+ },
+ "Dravet": {
+  "seeds": 9,
+  "with_drug": 4,
+  "dir_known": 0,
+  "cand": 115,
+  "unk": 115
+ },
+ "LGS": {
+  "seeds": 10,
+  "with_drug": 4,
+  "dir_known": 0,
+  "cand": 123,
+  "unk": 123
+ },
+ "CDKL5": {
+  "seeds": 4,
+  "with_drug": 2,
+  "dir_known": 0,
+  "cand": 14,
+  "unk": 14
+ },
+ "22q11": {
+  "seeds": 5,
+  "with_drug": 0,
+  "dir_known": 0,
+  "cand": 0
+ },
+ "Williams": {
+  "seeds": 2,
+  "with_drug": 1,
+  "dir_known": 0,
+  "cand": 1,
+  "unk": 1
+ }
+}

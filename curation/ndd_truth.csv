@@ -1,0 +1,33 @@
+group,symptom_domain,drug_name,tier,citation,date_first_known,adjudicator,status,comment
+ASD,irritability,RISPERIDONE,T1,FDA label: irritability associated with autistic disorder,2006-10-06,,seed_needs_adjudication,Irritability only; not core autism features
+ASD,irritability,ARIPIPRAZOLE,T1,FDA label: irritability associated with autistic disorder,2009-11-19,,seed_needs_adjudication,Irritability only; not core autism features
+ASD,sleep,MELATONIN,T1,EMA: Slenyto for insomnia in children with ASD,2018-09-20,,seed_needs_adjudication,Sleep only; EU authorisation
+ASD,social_communication,OXYTOCIN,N1,Sikich L et al. NEJM 2021;385:1462-1473. P=0.61,2021-10-14,,seed_needs_adjudication,Open Targets marks this pair as APPROVAL in error
+ASD,core,BUMETANIDE,N1,Fuentes J et al. Autism Res 2023;16(10):2021-2034. doi:10.1002/aur.3005. PMID 37794745,2023-10-04,,seed_needs_adjudication,"Citation and date from PubMed, not yet confirmed by a curator. Two phase 3 trials; no difference from placebo on CARS2 or any secondary endpoint. Date is the paper; the sponsor stopped both trials in 2021, so a curator may find an earlier public date."
+ASD,social_communication,BALOVAPTAN,N1,Jacob S et al. Lancet Psychiatry 2022;9(3):199-210. doi:10.1016/S2215-0366(21)00429-6. PMID 35151410,2022-02-10,,seed_needs_adjudication,"Citation and date from PubMed, not yet confirmed by a curator. V1aduct phase 3 in adults; terminated for futility at interim. Paediatric data are separate."
+ASD,social_communication,ARBACLOFEN,N1,Veenstra-VanderWeele J et al. Neuropsychopharmacology 2017;42(7):1390-1398. doi:10.1038/npp.2016.237. PMID 27748740,2016-10-17,,seed_needs_adjudication,"Citation and date from PubMed, not yet confirmed by a curator. Phase 2; no difference from placebo on the primary ABC Social Withdrawal/Lethargy subscale. A curator should decide whether phase 2 is adequate for N1."
+FragileX,behaviour,ARBACLOFEN,N1,Berry-Kravis E et al. J Neurodev Disord 2017;9:3. doi:10.1186/s11689-016-9181-6. PMID 28616094,2017-06-12,,seed_needs_adjudication,"Citation and date from PubMed, not yet confirmed by a curator. Two phase 3 trials; primary social avoidance outcome not met in either."
+FragileX,behaviour,MAVOGLURANT,N1,Berry-Kravis E et al. Sci Transl Med 2016;8(321):321ra5. doi:10.1126/scitranslmed.aab4109. PMID 26764156,2016-01-13,,seed_needs_adjudication,"Citation and date from PubMed, not yet confirmed by a curator. Two phase 2b trials; primary ABC-C(FX) endpoint not achieved in either."
+FragileX,behaviour,BASIMGLURANT,N1,Youssef EA et al. Neuropsychopharmacology 2018;43(3):503-512. doi:10.1038/npp.2017.177. PMID 28816242,2017-08-17,,seed_needs_adjudication,"Citation and date from PubMed, not yet confirmed by a curator. FragXis phase 2; no improvement over placebo on the ADAMS total score."
+Rett,core,TROFINETIDE,T1,FDA label: Rett syndrome,2023-03-10,,seed_needs_adjudication,No known human target in Open Targets; expected to be not assessable
+CDKL5,seizures,GANAXOLONE,T1,https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-treatment-seizures-associated-rare-disease-patients-two-years-age-and-older,2022-03-18,,seed_needs_adjudication,
+LGS,seizures,FENFLURAMINE,T1,https://www.ucb.com/newsroom/press-releases/article/us-fda-approves-finteplar-vfenfluramine-oral-solution-for-treatment-of-seizures-associated-with-lennox-gastaut-syndrome-lgs,2022-03-28,,seed_needs_adjudication,
+LGS,seizures,CLOBAZAM,T1,FDA label: Lennox-Gastaut syndrome,2011-10-21,,seed_needs_adjudication,
+LGS,seizures,RUFINAMIDE,T1,FDA label: Lennox-Gastaut syndrome,2008-11-14,,seed_needs_adjudication,
+LGS,seizures,CANNABIDIOL,T1,FDA label: Lennox-Gastaut syndrome,2018-06-25,,seed_needs_adjudication,
+Dravet,seizures,STIRIPENTOL,T1,FDA label: Dravet syndrome,2018-08-20,,seed_needs_adjudication,No curated mechanism target in Open Targets
+Dravet,seizures,CANNABIDIOL,T1,FDA label: Dravet syndrome,2018-06-25,,seed_needs_adjudication,
+Dravet,seizures,FENFLURAMINE,T1,FDA label: Dravet syndrome,2020-06-25,,seed_needs_adjudication,
+PraderWilli,hyperphagia,DIAZOXIDE CHOLINE,T1,https://www.drugs.com/newdrugs/fda-approves-vykat-xr-diazoxide-choline-hyperphagia-prader-willi-syndrome-6483.html,2025-03-26,,seed_needs_adjudication,
+PraderWilli,growth,SOMATROPIN,T1,FDA label: growth failure in Prader-Willi syndrome,2000-06-20,,seed_needs_adjudication,
+TSC,seizures,EVEROLIMUS,T1,FDA label: TSC-associated partial-onset seizures,2018-04-10,,seed_needs_adjudication,
+TSC,seizures,CANNABIDIOL,T1,FDA label: seizures associated with TSC,2020-07-31,,seed_needs_adjudication,
+Tourette,tics,HALOPERIDOL,T1,FDA label: Tourette's disorder,1986-01-01,,seed_needs_adjudication,Date is approximate; curator to confirm
+Tourette,tics,PIMOZIDE,T1,FDA label: Tourette's disorder,1984-07-31,,seed_needs_adjudication,
+Tourette,tics,ARIPIPRAZOLE,T1,FDA label: Tourette's disorder,2014-12-12,,seed_needs_adjudication,
+ADHD,attention,METHYLPHENIDATE,T1,FDA label: ADHD,1975-01-01,,seed_needs_adjudication,Date is approximate; curator to confirm
+ADHD,attention,ATOMOXETINE,T1,FDA label: ADHD,2002-11-26,,seed_needs_adjudication,
+ADHD,attention,GUANFACINE,T1,FDA label: ADHD (extended release),2009-09-02,,seed_needs_adjudication,
+ADHD,attention,CLONIDINE,T1,FDA label: ADHD (extended release),2010-09-28,,seed_needs_adjudication,
+ADHD,attention,LISDEXAMFETAMINE,T1,FDA label: ADHD,2007-02-23,,seed_needs_adjudication,
+ADHD,attention,VILOXAZINE,T1,FDA label: ADHD,2021-04-02,,seed_needs_adjudication,

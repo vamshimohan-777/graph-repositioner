@@ -1,0 +1,795 @@
+{
+  "n_unique_hits": 5657,
+  "per_group": [
+    {
+      "group": "ASD",
+      "api_hits": 1897,
+      "strict_condition": 1844,
+      "drug_like": 446,
+      "supp_only": 66,
+      "phase2plus": 323,
+      "phase3plus": 120,
+      "stopped": 55,
+      "why_text": 49,
+      "with_results": 152,
+      "child": 382
+    },
+    {
+      "group": "ADHD",
+      "api_hits": 1626,
+      "strict_condition": 1521,
+      "drug_like": 679,
+      "supp_only": 66,
+      "phase2plus": 562,
+      "phase3plus": 435,
+      "stopped": 57,
+      "why_text": 50,
+      "with_results": 285,
+      "child": 431
+    },
+    {
+      "group": "ID_DD",
+      "api_hits": 2874,
+      "strict_condition": 452,
+      "drug_like": 70,
+      "supp_only": 8,
+      "phase2plus": 46,
+      "phase3plus": 28,
+      "stopped": 5,
+      "why_text": 3,
+      "with_results": 13,
+      "child": 53
+    },
+    {
+      "group": "NDD_generic",
+      "api_hits": 4461,
+      "strict_condition": 234,
+      "drug_like": 46,
+      "supp_only": 9,
+      "phase2plus": 30,
+      "phase3plus": 16,
+      "stopped": 0,
+      "why_text": 0,
+      "with_results": 6,
+      "child": 41
+    },
+    {
+      "group": "Tourette_Tic",
+      "api_hits": 240,
+      "strict_condition": 216,
+      "drug_like": 82,
+      "supp_only": 5,
+      "phase2plus": 63,
+      "phase3plus": 29,
+      "stopped": 17,
+      "why_text": 15,
+      "with_results": 37,
+      "child": 60
+    },
+    {
+      "group": "FragileX",
+      "api_hits": 94,
+      "strict_condition": 94,
+      "drug_like": 72,
+      "supp_only": 4,
+      "phase2plus": 56,
+      "phase3plus": 17,
+      "stopped": 9,
+      "why_text": 8,
+      "with_results": 22,
+      "child": 46
+    },
+    {
+      "group": "Rett",
+      "api_hits": 67,
+      "strict_condition": 67,
+      "drug_like": 47,
+      "supp_only": 4,
+      "phase2plus": 40,
+      "phase3plus": 18,
+      "stopped": 7,
+      "why_text": 7,
+      "with_results": 14,
+      "child": 44
+    },
+    {
+      "group": "Angelman",
+      "api_hits": 30,
+      "strict_condition": 30,
+      "drug_like": 26,
+      "supp_only": 1,
+      "phase2plus": 18,
+      "phase3plus": 9,
+      "stopped": 5,
+      "why_text": 5,
+      "with_results": 8,
+      "child": 25
+    },
+    {
+      "group": "PhelanMcDermid",
+      "api_hits": 17,
+      "strict_condition": 15,
+      "drug_like": 12,
+      "supp_only": 1,
+      "phase2plus": 10,
+      "phase3plus": 2,
+      "stopped": 0,
+      "why_text": 0,
+      "with_results": 5,
+      "child": 12
+    },
+    {
+      "group": "PraderWilli",
+      "api_hits": 110,
+      "strict_condition": 107,
+      "drug_like": 71,
+      "supp_only": 4,
+      "phase2plus": 59,
+      "phase3plus": 33,
+      "stopped": 19,
+      "why_text": 17,
+      "with_results": 23,
+      "child": 57
+    },
+    {
+      "group": "Down",
+      "api_hits": 310,
+      "strict_condition": 294,
+      "drug_like": 73,
+      "supp_only": 7,
+      "phase2plus": 53,
+      "phase3plus": 21,
+      "stopped": 11,
+      "why_text": 11,
+      "with_results": 21,
+      "child": 44
+    },
+    {
+      "group": "TSC",
+      "api_hits": 88,
+      "strict_condition": 78,
+      "drug_like": 62,
+      "supp_only": 1,
+      "phase2plus": 56,
+      "phase3plus": 25,
+      "stopped": 8,
+      "why_text": 7,
+      "with_results": 28,
+      "child": 44
+    },
+    {
+      "group": "Dravet",
+      "api_hits": 65,
+      "strict_condition": 49,
+      "drug_like": 44,
+      "supp_only": 1,
+      "phase2plus": 40,
+      "phase3plus": 25,
+      "stopped": 10,
+      "why_text": 10,
+      "with_results": 18,
+      "child": 40
+    },
+    {
+      "group": "LGS",
+      "api_hits": 56,
+      "strict_condition": 54,
+      "drug_like": 43,
+      "supp_only": 1,
+      "phase2plus": 38,
+      "phase3plus": 30,
+      "stopped": 10,
+      "why_text": 10,
+      "with_results": 20,
+      "child": 39
+    },
+    {
+      "group": "CDKL5",
+      "api_hits": 65,
+      "strict_condition": 10,
+      "drug_like": 7,
+      "supp_only": 1,
+      "phase2plus": 7,
+      "phase3plus": 3,
+      "stopped": 0,
+      "why_text": 0,
+      "with_results": 3,
+      "child": 7
+    },
+    {
+      "group": "22q11",
+      "api_hits": 31,
+      "strict_condition": 30,
+      "drug_like": 19,
+      "supp_only": 1,
+      "phase2plus": 11,
+      "phase3plus": 2,
+      "stopped": 4,
+      "why_text": 4,
+      "with_results": 9,
+      "child": 17
+    },
+    {
+      "group": "Williams",
+      "api_hits": 12,
+      "strict_condition": 12,
+      "drug_like": 6,
+      "supp_only": 0,
+      "phase2plus": 5,
+      "phase3plus": 2,
+      "stopped": 0,
+      "why_text": 0,
+      "with_results": 2,
+      "child": 6
+    },
+    {
+      "group": "DCD",
+      "api_hits": 58,
+      "strict_condition": 46,
+      "drug_like": 1,
+      "supp_only": 0,
+      "phase2plus": 0,
+      "phase3plus": 0,
+      "stopped": 0,
+      "why_text": 0,
+      "with_results": 0,
+      "child": 1
+    },
+    {
+      "group": "Learning",
+      "api_hits": 135,
+      "strict_condition": 294,
+      "drug_like": 25,
+      "supp_only": 5,
+      "phase2plus": 16,
+      "phase3plus": 12,
+      "stopped": 1,
+      "why_text": 1,
+      "with_results": 8,
+      "child": 20
+    },
+    {
+      "group": "Language",
+      "api_hits": 157,
+      "strict_condition": 145,
+      "drug_like": 9,
+      "supp_only": 1,
+      "phase2plus": 8,
+      "phase3plus": 1,
+      "stopped": 0,
+      "why_text": 0,
+      "with_results": 0,
+      "child": 7
+    },
+    {
+      "group": "FASD",
+      "api_hits": 61,
+      "strict_condition": 59,
+      "drug_like": 7,
+      "supp_only": 4,
+      "phase2plus": 5,
+      "phase3plus": 2,
+      "stopped": 0,
+      "why_text": 0,
+      "with_results": 3,
+      "child": 6
+    }
+  ],
+  "n_strict_any": 5051,
+  "n_druglike_any": 1691,
+  "multi_group_trials": 107,
+  "roles": {
+    "no_arm_info": 167,
+    "experimental": 1564,
+    "comparator_only": 409,
+    "other_arm": 62
+  },
+  "resolver": {
+    "mentions": 2202,
+    "tiers": {
+      "T1_exact": 1192,
+      "unresolved": 384,
+      "T4_otherNames": 111,
+      "T2_cleaned": 351,
+      "T5_trial_mesh": 82,
+      "T3_combo_split": 82
+    },
+    "unique": 1303,
+    "unique_tiers": {
+      "T1_exact": 432,
+      "unresolved": 340,
+      "T4_otherNames": 100,
+      "T2_cleaned": 282,
+      "T5_trial_mesh": 71,
+      "T3_combo_split": 78
+    }
+  },
+  "resolved_drugs": 355,
+  "resolved_with_moa": 237,
+  "resolved_no_moa_ids": [
+    "CHEMBL106",
+    "CHEMBL107874",
+    "CHEMBL1082",
+    "CHEMBL1149",
+    "CHEMBL1200574",
+    "CHEMBL1200679",
+    "CHEMBL1200711",
+    "CHEMBL1200830",
+    "CHEMBL1200928",
+    "CHEMBL1200929",
+    "CHEMBL1201073",
+    "CHEMBL1201230",
+    "CHEMBL1201478",
+    "CHEMBL1201498",
+    "CHEMBL1201507",
+    "CHEMBL1201599",
+    "CHEMBL1204644",
+    "CHEMBL1222251",
+    "CHEMBL122270",
+    "CHEMBL1229211",
+    "CHEMBL1230866",
+    "CHEMBL1231574",
+    "CHEMBL1232801",
+    "CHEMBL1234886",
+    "CHEMBL1236802",
+    "CHEMBL1240772",
+    "CHEMBL1261",
+    "CHEMBL1289110",
+    "CHEMBL129",
+    "CHEMBL1330596",
+    "CHEMBL1364",
+    "CHEMBL136800",
+    "CHEMBL1401",
+    "CHEMBL1407943",
+    "CHEMBL1434",
+    "CHEMBL1469",
+    "CHEMBL1528",
+    "CHEMBL1543",
+    "CHEMBL1679",
+    "CHEMBL1738972",
+    "CHEMBL1741134",
+    "CHEMBL177367",
+    "CHEMBL1863514",
+    "CHEMBL1899506",
+    "CHEMBL1908906",
+    "CHEMBL196",
+    "CHEMBL197084",
+    "CHEMBL1983350",
+    "CHEMBL2029605",
+    "CHEMBL2057301",
+    "CHEMBL2087003",
+    "CHEMBL2105373",
+    "CHEMBL2105935",
+    "CHEMBL2106179",
+    "CHEMBL2107910",
+    "CHEMBL2108102",
+    "CHEMBL2108161",
+    "CHEMBL2108467",
+    "CHEMBL2108546",
+    "CHEMBL2108558",
+    "CHEMBL2108563",
+    "CHEMBL2108728",
+    "CHEMBL2108866",
+    "CHEMBL2110563",
+    "CHEMBL238071",
+    "CHEMBL2387742",
+    "CHEMBL239800",
+    "CHEMBL262777",
+    "CHEMBL263881",
+    "CHEMBL285123",
+    "CHEMBL3039113",
+    "CHEMBL3338326",
+    "CHEMBL33864",
+    "CHEMBL3416885",
+    "CHEMBL350221",
+    "CHEMBL367149",
+    "CHEMBL3681419",
+    "CHEMBL3833333",
+    "CHEMBL3833369",
+    "CHEMBL3989727",
+    "CHEMBL417",
+    "CHEMBL417675",
+    "CHEMBL4297224",
+    "CHEMBL4297264",
+    "CHEMBL4297305",
+    "CHEMBL4297557",
+    "CHEMBL4297585",
+    "CHEMBL4297620",
+    "CHEMBL4297672",
+    "CHEMBL4298065",
+    "CHEMBL454801",
+    "CHEMBL4594461",
+    "CHEMBL4594501",
+    "CHEMBL468154",
+    "CHEMBL4791762",
+    "CHEMBL4802144",
+    "CHEMBL4804173",
+    "CHEMBL48802",
+    "CHEMBL497318",
+    "CHEMBL5095259",
+    "CHEMBL5095386",
+    "CHEMBL5095469",
+    "CHEMBL5314358",
+    "CHEMBL5314465",
+    "CHEMBL5314507",
+    "CHEMBL5426285",
+    "CHEMBL550961",
+    "CHEMBL55643",
+    "CHEMBL600",
+    "CHEMBL6068484",
+    "CHEMBL6068612",
+    "CHEMBL64391",
+    "CHEMBL64545",
+    "CHEMBL671",
+    "CHEMBL71752",
+    "CHEMBL771",
+    "CHEMBL852",
+    "CHEMBL88"
+  ],
+  "phase_counts": {
+    "('PHASE3',)": 406,
+    "('NA',)": 179,
+    "('PHASE2', 'PHASE3')": 64,
+    "('PHASE2',)": 467,
+    "('PHASE1',)": 157,
+    "('PHASE1', 'PHASE2')": 84,
+    "('PHASE4',)": 299,
+    "('EARLY_PHASE1',)": 35
+  },
+  "trials_resolved": 1394,
+  "trials_with_moa": 1210,
+  "ot_trial_coverage": [
+    1622,
+    1691
+  ],
+  "ot_roles": {
+    "no_arm_info": 105,
+    "experimental": 759,
+    "name_not_matched": 968,
+    "comparator_only": 169,
+    "other_arm": 19
+  },
+  "pair_agreement": {
+    "naive": 1633,
+    "ot": 1755,
+    "agree": 1460
+  },
+  "ndd_stop_reasons": {
+    "Negative": 24,
+    "Business_Administrative": 50,
+    "Study_Staff_Moved": 6,
+    "Insufficient_Enrollment": 50,
+    "Covid19": 13,
+    "Invalid_Reason": 11,
+    "Another_Study": 13,
+    "Study_Design": 9,
+    "Regulatory": 8,
+    "Logistics_Resources": 13,
+    "Uncategorised": 2,
+    "Safety_Sideeffects": 1,
+    "No_Context": 1
+  },
+  "truth": {
+    "ASD": {
+      "total": 135,
+      "approval": 4,
+      "phase3": 26,
+      "approved_names": [
+        "ARIPIPRAZOLE",
+        "MELATONIN",
+        "OXYTOCIN",
+        "RISPERIDONE"
+      ]
+    },
+    "ADHD": {
+      "total": 119,
+      "approval": 43,
+      "phase3": 18,
+      "approved_names": [
+        "ACETYLCARNITINE",
+        "ADRAFINIL",
+        "ALTROPANE",
+        "AMPHETAMINE",
+        "ANIRACETAM",
+        "ARMODAFINIL",
+        "ATOMOXETINE",
+        "CAFFEINE",
+        "CHEMBL2142890",
+        "CITICOLINE",
+        "CLONIDINE",
+        "DASOTRALINE",
+        "DESIPRAMINE",
+        "DEXMETHYLPHENIDATE",
+        "DEXTROAMPHETAMINE",
+        "FENCAMFAMIN",
+        "FENETHYLLINE",
+        "FENOZOLONE",
+        "FIPEXIDE",
+        "GUANFACINE",
+        "IDEBENONE",
+        "LINOPIRDINE",
+        "LISDEXAMFETAMINE",
+        "MEBICAR",
+        "MECLOFENOXATE",
+        "METHAMPHETAMINE",
+        "METHYLPHENIDATE",
+        "MODAFINIL",
+        "NIZOFENONE",
+        "OXIRACETAM",
+        "PEMOLINE",
+        "PHENIBUT",
+        "PIPRADROL",
+        "PIRACETAM",
+        "PIRISUDANOL",
+        "PRAMIRACETAM",
+        "PROLINTANE",
+        "PROPENTOFYLLINE",
+        "PYRITINOL",
+        "SERDEXMETHYLPHENIDATE",
+        "SOLRIAMFETOL",
+        "VILOXAZINE",
+        "VINPOCETINE"
+      ]
+    },
+    "ID": {
+      "total": 17,
+      "approval": 0,
+      "phase3": 5,
+      "approved_names": []
+    },
+    "GDD": {
+      "total": 5,
+      "approval": 0,
+      "phase3": 2,
+      "approved_names": []
+    },
+    "Tourette": {
+      "total": 33,
+      "approval": 3,
+      "phase3": 6,
+      "approved_names": [
+        "ARIPIPRAZOLE",
+        "HALOPERIDOL",
+        "PIMOZIDE"
+      ]
+    },
+    "FragileX": {
+      "total": 30,
+      "approval": 0,
+      "phase3": 5,
+      "approved_names": []
+    },
+    "Rett": {
+      "total": 21,
+      "approval": 1,
+      "phase3": 5,
+      "approved_names": [
+        "TROFINETIDE"
+      ]
+    },
+    "Angelman": {
+      "total": 14,
+      "approval": 0,
+      "phase3": 3,
+      "approved_names": []
+    },
+    "PhelanMcDermid": {
+      "total": 6,
+      "approval": 0,
+      "phase3": 2,
+      "approved_names": []
+    },
+    "PraderWilli": {
+      "total": 21,
+      "approval": 1,
+      "phase3": 11,
+      "approved_names": [
+        "SOMATROPIN"
+      ]
+    },
+    "Down": {
+      "total": 19,
+      "approval": 0,
+      "phase3": 6,
+      "approved_names": []
+    },
+    "TSC": {
+      "total": 12,
+      "approval": 2,
+      "phase3": 3,
+      "approved_names": [
+        "EVEROLIMUS",
+        "SIROLIMUS"
+      ]
+    },
+    "Dravet": {
+      "total": 10,
+      "approval": 3,
+      "phase3": 5,
+      "approved_names": [
+        "CANNABIDIOL",
+        "FENFLURAMINE",
+        "STIRIPENTOL"
+      ]
+    },
+    "LGS": {
+      "total": 11,
+      "approval": 5,
+      "phase3": 6,
+      "approved_names": [
+        "CANNABIDIOL",
+        "CLOBAZAM",
+        "LAMOTRIGINE",
+        "RUFINAMIDE",
+        "TOPIRAMATE"
+      ]
+    },
+    "CDKL5": {
+      "total": 2,
+      "approval": 0,
+      "phase3": 1,
+      "approved_names": []
+    },
+    "22q11": {
+      "total": 6,
+      "approval": 0,
+      "phase3": 0,
+      "approved_names": []
+    },
+    "Williams": {
+      "total": 2,
+      "approval": 0,
+      "phase3": 0,
+      "approved_names": []
+    },
+    "Dyslexia": {
+      "total": 0,
+      "approval": 0,
+      "phase3": 0,
+      "approved_names": []
+    }
+  },
+  "repurp_pairs": {
+    "2014": 142,
+    "2015": 130,
+    "2016": 113,
+    "2017": 102,
+    "2018": 84,
+    "2019": 73,
+    "2020": 61,
+    "2021": 56,
+    "2022": 43,
+    "2023": 27,
+    "2024": 21
+  },
+  "repurp_by_group_2020": {
+    "ADHD": 4,
+    "Tourette": 2,
+    "ASD": 26,
+    "PhelanMcDermid": 1,
+    "ID": 5,
+    "FragileX": 6,
+    "TSC": 3,
+    "Down": 7,
+    "Dyslexia": 1,
+    "Williams": 1,
+    "Rett": 4,
+    "PraderWilli": 1
+  },
+  "harmonic_err": [
+    2.6987637036859913e-06,
+    8.874862870822398e-05
+  ],
+  "seeds": {
+    "ASD": {
+      "all": 4940,
+      "curated": 149,
+      "druggable": 21
+    },
+    "ADHD": {
+      "all": 3547,
+      "curated": 17,
+      "druggable": 3
+    },
+    "ID": {
+      "all": 3972,
+      "curated": 573,
+      "druggable": 82
+    },
+    "GDD": {
+      "all": 2946,
+      "curated": 281,
+      "druggable": 44
+    },
+    "NDD_generic": {
+      "all": 9720,
+      "curated": 1144,
+      "druggable": 141
+    },
+    "Tourette": {
+      "all": 551,
+      "curated": 2,
+      "druggable": 0
+    },
+    "FragileX": {
+      "all": 1413,
+      "curated": 5,
+      "druggable": 0
+    },
+    "Rett": {
+      "all": 1393,
+      "curated": 6,
+      "druggable": 2
+    },
+    "Angelman": {
+      "all": 1352,
+      "curated": 7,
+      "druggable": 1
+    },
+    "PhelanMcDermid": {
+      "all": 581,
+      "curated": 1,
+      "druggable": 0
+    },
+    "PraderWilli": {
+      "all": 1000,
+      "curated": 6,
+      "druggable": 0
+    },
+    "Down": {
+      "all": 4184,
+      "curated": 4,
+      "druggable": 1
+    },
+    "TSC": {
+      "all": 1417,
+      "curated": 4,
+      "druggable": 1
+    },
+    "Dravet": {
+      "all": 1182,
+      "curated": 9,
+      "druggable": 4
+    },
+    "LGS": {
+      "all": 1023,
+      "curated": 10,
+      "druggable": 4
+    },
+    "CDKL5": {
+      "all": 373,
+      "curated": 4,
+      "druggable": 2
+    },
+    "22q11": {
+      "all": 1637,
+      "curated": 5,
+      "druggable": 0
+    },
+    "Williams": {
+      "all": 773,
+      "curated": 2,
+      "druggable": 1
+    },
+    "Dyslexia": {
+      "all": 339,
+      "curated": 2,
+      "druggable": 0
+    }
+  },
+  "popularity_auc": {
+    "mean_auroc": 0.7960594275554326,
+    "median_auroc": 0.8079158433104731,
+    "mean_ap": 0.024455282893996715,
+    "n_diseases": 401,
+    "lookup_recall_mean": 0.5505922958259499
+  },
+  "direction": {
+    "seeds_union": 1378,
+    "seeds_with_dir": 666,
+    "seeds_signed_targets": 166,
+    "seeds_both": 61,
+    "moa_signed": 5609,
+    "moa_total": 6092
+  }
+}

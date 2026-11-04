@@ -1,0 +1,152 @@
+# NDD scope. Disease IDs are as used by Open Targets 26.09, confirmed by lookup on 2026-11-04.
+#
+# tier A: evaluated and scored. tier B: scored only, because trials are too few or too heterogeneous.
+# kind: monogenic and polygenic groups are never pooled in a metric.
+# strict_text: matches a registry condition or MeSH term. It backs up ID mapping and is the only link
+#              for groups whose condition has no Open Targets disease ID (see pseudo_id).
+# Note the leading \b on "tic": without it the pattern also matches "autistic disorder".
+
+generic_branch: MONDO_0700092
+
+groups:
+  ASD:
+    tier: A
+    label: Autism spectrum disorder
+    kind: polygenic
+    root_ids: [MONDO_0005258, MONDO_0005260]
+    strict_text: '\bautis|asperger|pervasive developmental'
+  ADHD:
+    tier: A
+    label: Attention deficit hyperactivity disorder
+    kind: polygenic
+    root_ids: [MONDO_0007743]
+    strict_text: 'attention.?deficit|\badhd\b|hyperkinetic'
+  Tourette:
+    tier: A
+    label: Tourette syndrome and tic disorders
+    kind: polygenic
+    root_ids: [MONDO_0007661, MONDO_0002420]
+    strict_text: 'tourette|\btics?\b|\btic disorder'
+  Down:
+    tier: A
+    label: Down syndrome
+    kind: monogenic_or_chromosomal
+    root_ids: [MONDO_0008608]
+    strict_text: 'down.?s? syndrome|trisomy 21'
+  FragileX:
+    tier: A
+    label: Fragile X syndrome
+    kind: monogenic_or_chromosomal
+    root_ids: [MONDO_0010383]
+    strict_text: 'fragile.?x'
+  PraderWilli:
+    tier: A
+    label: Prader-Willi syndrome
+    kind: monogenic_or_chromosomal
+    root_ids: [MONDO_0008300]
+    strict_text: 'prader'
+  TSC:
+    tier: A
+    label: Tuberous sclerosis complex
+    kind: monogenic_or_chromosomal
+    tumours_are_manifestation: true
+    root_ids: [MONDO_0001734]
+    strict_text: 'tuberous sclerosis'
+  Rett:
+    tier: A
+    label: Rett syndrome
+    kind: monogenic_or_chromosomal
+    root_ids: [MONDO_0010726]
+    strict_text: '\brett\b'
+  Dravet:
+    tier: A
+    label: Dravet syndrome
+    kind: monogenic_or_chromosomal
+    root_ids: [MONDO_0100135]
+    strict_text: 'dravet|severe myoclonic epilepsy'
+  LGS:
+    tier: A
+    label: Lennox-Gastaut syndrome
+    kind: heterogeneous
+    root_ids: [MONDO_0016532]
+    strict_text: 'lennox'
+  Angelman:
+    tier: A
+    label: Angelman syndrome
+    kind: monogenic_or_chromosomal
+    root_ids: [MONDO_0007113]
+    strict_text: 'angelman'
+  ID_DD:
+    tier: B
+    label: Intellectual disability and developmental delay
+    kind: heterogeneous
+    root_ids: [HP_0001249, HP_0001263, HP_0012758]
+    strict_text: 'intellectual disab|developmental delay|developmental disab|mental retard'
+  Learning:
+    tier: B
+    label: Learning disorders
+    kind: heterogeneous
+    root_ids: [MONDO_0005489, HP_0001328, MONDO_0004681, HP_0002442]
+    strict_text: 'dyslexia|learning dis|dyscalculia'
+  "22q11":
+    tier: B
+    label: 22q11.2 deletion syndrome
+    kind: monogenic_or_chromosomal
+    root_ids: [MONDO_0018923]
+    strict_text: '22q11|digeorge|velocardiofacial'
+  PhelanMcDermid:
+    tier: B
+    label: Phelan-McDermid syndrome
+    kind: monogenic_or_chromosomal
+    root_ids: [MONDO_0011652]
+    strict_text: 'phelan|22q13|shank3'
+  Language:
+    tier: B
+    label: Language and speech disorders
+    kind: heterogeneous
+    root_ids: [MONDO_0004750, MONDO_0000724, MONDO_0011184]
+    strict_text: 'language (disorder|impair|delay)|speech sound|apraxia of speech'
+  CDKL5:
+    tier: B
+    label: CDKL5 deficiency disorder
+    kind: monogenic_or_chromosomal
+    root_ids: [MONDO_0100039]
+    strict_text: 'cdkl5'
+  FASD:
+    tier: B
+    label: Fetal alcohol spectrum disorder
+    kind: heterogeneous
+    root_ids: []
+    pseudo_id: GR_FASD
+    strict_text: 'fetal alcohol'
+  Williams:
+    tier: B
+    label: Williams syndrome
+    kind: monogenic_or_chromosomal
+    root_ids: [MONDO_0008678]
+    strict_text: 'williams.?(beuren)?.?syndrome'
+  DCD:
+    tier: B
+    label: Developmental coordination disorder
+    kind: heterogeneous
+    root_ids: []
+    pseudo_id: GR_DCD
+    strict_text: 'coordination disorder'
+
+# Symptom domains are tagged from titles, conditions and primary outcomes. Curated values win.
+# Patterns use word boundaries, so "tic" cannot fire inside "autistic".
+symptom_domains:
+  seizures: '\bseizures?\b|\bepilep|\bspasms?\b'
+  irritability: '\birritab|\baggress|\btantrum'
+  sleep: '\binsomnia\b|\bsleep\b'
+  hyperphagia: '\bhyperphagia\b|\bappetite\b|\bobes'
+  attention: '\battention\b|\bhyperactiv|\badhd\b'
+  anxiety: '\banxiety\b'
+  repetitive_behaviour: '\brepetitive\b|\bstereotyp'
+  tics: '\btics?\b'
+  social_communication: '\bsocial\b|\bcommunication\b'
+  cognition: '\bcogniti|\bmemory\b|\bintellectual\b'
+  language: '\blanguage\b|\bspeech\b'
+  motor: '\bmotor\b|\bgait\b'
+  gastrointestinal: '\bconstipat|\bgastro|\bbowel\b'
+  oncology: '\bleuk|\blymphom|\bcancer\b|\bcarcinom|\bneoplasm|\btumou?rs?\b'

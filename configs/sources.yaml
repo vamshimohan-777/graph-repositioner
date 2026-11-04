@@ -1,0 +1,211 @@
+# Pinned data sources. Versions and licence terms were checked on 2026-11-04.
+# This is an engineering summary, not legal advice. See docs/ARCHITECTURE.md section 4.
+#
+# release_date is what as-of folds compare against. Where the exact date is unknown it is set
+# conservatively late, so a release is never treated as public before it was.
+
+profiles:
+  commercial_safe:
+    - ctgov
+    - opentargets
+    - opentargets_mechanism
+    - chembl
+    - drugcentral
+    - string
+    - gencc
+    - sysndd
+    - openfda
+  academic:
+    - ctgov
+    - opentargets
+    - opentargets_mechanism
+    - chembl
+    - drugcentral
+    - string
+    - gencc
+    - sysndd
+    - openfda
+    - cto
+    - sfari
+    - disgenet
+
+sources:
+  ctgov:
+    licence: ctgov-terms
+    commercial_ok: true
+    attribution: >-
+      Data from ClinicalTrials.gov. State the date processed and describe modifications.
+      No proprietary rights may be asserted in the data.
+    current: "2026-11-03"
+    versions:
+      "2026-11-03":
+        release_date: 2026-11-03
+        files:
+          - name: ctg-studies.json.zip
+            url: https://clinicaltrials.gov/api/v2/studies/download?format=json.zip
+
+  opentargets:
+    licence: CC0-1.0-with-source-conditions
+    commercial_ok: true
+    attribution: Open Targets Platform. Some underlying sources carry their own terms.
+    current: "26.09"
+    versions:
+      "26.09":
+        release_date: 2026-09-30
+        directory_base: https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output
+        directories:
+          - association_by_datasource_direct
+          - clinical_indication
+          - clinical_report
+          - disease
+          - disease_phenotype
+          - drug_mechanism_of_action
+          - drug_molecule
+          - drug_warning
+          - evidence_eva
+          - evidence_gene2phenotype
+          - evidence_gene_burden
+          - evidence_orphanet
+          - evidence_uniprot_variants
+          - interaction
+          - openfda_significant_adverse_drug_reactions
+          - target
+          - target_safety_event
+
+  opentargets_mechanism:
+    licence: CC0-1.0-with-source-conditions
+    commercial_ok: true
+    attribution: Open Targets Platform historical releases, used only for as-of drug mechanisms.
+    current: "24.09"
+    versions:
+      "22.11":
+        release_date: 2022-11-30
+        directory_base: https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/22.11/output/etl/parquet
+        directories: [mechanismOfAction]
+      "23.12":
+        release_date: 2023-12-31
+        directory_base: https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/23.12/output/etl/parquet
+        directories: [mechanismOfAction]
+      "24.09":
+        release_date: 2024-09-30
+        directory_base: https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/24.09/output/etl/parquet
+        directories: [mechanismOfAction]
+
+  chembl:
+    licence: CC-BY-SA-3.0
+    commercial_ok: true
+    share_alike: true
+    attribution: ChEMBL, EMBL-EBI.
+    current: "37"
+    versions:
+      "37":
+        release_date: 2026-05-29
+        files:
+          - name: chembl_37_sqlite.tar.gz
+            url: https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_37/chembl_37_sqlite.tar.gz
+
+  drugcentral:
+    licence: CC-BY-SA-4.0
+    commercial_ok: true
+    share_alike: true
+    attribution: DrugCentral.
+    current: "2027"
+    versions:
+      "2027":
+        release_date: 2026-09-25
+        files:
+          - name: drug.target.interaction.tsv.gz
+            url: https://unmtid-dbs.net/download/DrugCentral/2027/drug.target.interaction.tsv.gz
+
+  string:
+    licence: CC-BY-4.0
+    commercial_ok: true
+    attribution: STRING. Credit STRING and indicate changes.
+    current: "12.5"
+    versions:
+      "11.0":
+        release_date: 2019-02-01
+        files:
+          - name: 9606.protein.links.detailed.v11.0.txt.gz
+            url: https://stringdb-downloads.org/download/protein.links.detailed.v11.0/9606.protein.links.detailed.v11.0.txt.gz
+      "11.5":
+        release_date: 2021-09-01
+        files:
+          - name: 9606.protein.physical.links.detailed.v11.5.txt.gz
+            url: https://stringdb-downloads.org/download/protein.physical.links.detailed.v11.5/9606.protein.physical.links.detailed.v11.5.txt.gz
+      "12.0":
+        release_date: 2023-08-01
+        files:
+          - name: 9606.protein.physical.links.detailed.v12.0.txt.gz
+            url: https://stringdb-downloads.org/download/protein.physical.links.detailed.v12.0/9606.protein.physical.links.detailed.v12.0.txt.gz
+      "12.5":
+        release_date: 2026-09-29
+        files:
+          - name: 9606.protein.physical.links.detailed.v12.5.txt.gz
+            url: https://stringdb-downloads.org/download/protein.physical.links.detailed.v12.5/9606.protein.physical.links.detailed.v12.5.txt.gz
+
+  gencc:
+    licence: CC0-1.0
+    commercial_ok: true
+    attribution: The Gene Curation Coalition.
+    current: "2026-11-04"
+    versions:
+      "2026-11-04":
+        release_date: 2026-11-04
+        files:
+          - name: gencc-submissions.tsv
+            url: https://search.thegencc.org/download/action/submissions-export-tsv
+
+  sysndd:
+    licence: CC-BY-4.0
+    commercial_ok: true
+    attribution: SysNDD.
+    current: "2026-11-04"
+    versions:
+      "2026-11-04":
+        release_date: 2026-11-04
+        api: https://sysndd.dbmr.unibe.ch/api/entity/
+
+  openfda:
+    licence: CC0-1.0
+    commercial_ok: true
+    attribution: openFDA. Do not imply FDA endorsement.
+    current: "live"
+    versions:
+      "live":
+        release_date: 2026-11-04
+        api: https://api.fda.gov/drug/label.json
+
+  # Optional. Not fetched by default. Check each licence before use.
+  cto:
+    licence: unverified
+    commercial_ok: false
+    optional: true
+    attribution: CTO clinical trial outcome labels (Gao et al.).
+    current: manual
+    versions:
+      manual:
+        release_date: 2024-06-30
+        manual: true
+
+  sfari:
+    licence: all-rights-reserved-unverified
+    commercial_ok: false
+    optional: true
+    attribution: SFARI Gene, Simons Foundation. Terms not confirmed; academic sensitivity runs only.
+    current: manual
+    versions:
+      manual:
+        release_date: 2026-11-04
+        manual: true
+
+  disgenet:
+    licence: proprietary-academic
+    commercial_ok: false
+    optional: true
+    attribution: DISGENET. Commercial use needs a paid licence.
+    current: manual
+    versions:
+      manual:
+        release_date: 2026-11-04
+        manual: true

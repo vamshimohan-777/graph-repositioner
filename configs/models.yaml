@@ -1,0 +1,60 @@
+# Scorer settings. Attention scorers may use trial-derived edges. Support scorers may not.
+
+attention:
+  cf: {}
+  flow:
+    smoothing: 1.0
+  kge:
+    model: ComplEx
+    embedding_dim: 128
+    epochs: 100
+    batch_size: 2048
+    # Chosen on training fit alone, never on outcomes. Recovery of training edges at T=2014 against random non-edges for the
+    # same disease: 0.70 at 0.001, 0.998 at 0.01. S4 is the reverse: 0.985 and 0.994 at 0.001, 0.84 and 0.80 at 0.01.
+    learning_rate: 0.01
+    seed: 17
+
+support:
+  network: string_physical
+  proximity:
+    null_samples: 100
+    degree_bins: 10
+    seed: 17
+  propagation:
+    restart: 0.5
+    iterations: 40
+  kge:
+    model: TransE
+    embedding_dim: 128
+    epochs: 100
+    batch_size: 4096
+    learning_rate: 0.001
+    seed: 17
+    relations: [drug_acts_on_gene, gene_associated_with_disease, gene_interacts_with_gene]
+  gnn:
+    hidden_dim: 64
+    layers: 2
+    epochs: 12
+    batch_size: 512
+    # Neighbours drawn per node at each layer, from the seed outward.
+    fanouts: [10, 10]
+    learning_rate: 0.01
+    seed: 17
+  ranker:
+    components: [S0, S3, pathway_overlap]
+    n_estimators: 200
+    learning_rate: 0.05
+    num_leaves: 15
+    seed: 17
+
+release:
+  attention_scorer: A1
+  support_scorer: S1
+  network_scorer: S3
+  # Set true only if Gate 3 passes. Until then network support is shown as explanation, not as a tier.
+  ship_network_tier: false
+  network_top_fraction: 0.1
+  # High enough to card every S-A, S-B and caution drug and every drug tried in a group. At 200 the real data lost
+  # risperidone's ASD card, because cards fill in tier order and a tested drug can sit in a low tier.
+  cards_per_group: 1000
+  related_trials_per_card: 20

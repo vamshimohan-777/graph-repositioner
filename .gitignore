@@ -1,0 +1,25 @@
+# Data lives under GR_DATA_ROOT and is tracked by DVC, never by git.
+/data/
+*.parquet
+*.duckdb
+!tests/fixtures/*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Experiment tracking
+mlruns/
+
+# DVC internals that should stay local
+/.dvc/tmp
+/.dvc/cache
+
+# Local secrets
+.env

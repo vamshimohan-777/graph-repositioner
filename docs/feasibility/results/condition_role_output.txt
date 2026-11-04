@@ -1,0 +1,23 @@
+protocolSection.conditionsModule.conditions: OK
+protocolSection.conditionsModule.keywords: OK
+protocolSection.eligibilityModule.minimumAge: OK
+protocolSection.eligibilityModule.maximumAge: OK
+protocolSection.statusModule.overallStatus: OK
+protocolSection.armsInterventionsModule.interventions.type: OK
+protocolSection.armsInterventionsModule.interventions.name: OK
+protocolSection.outcomesModule.primaryOutcomes.measure: OK
+protocolSection.designModule.enrollmentInfo.count: OK
+protocolSection.statusModule.completionDateStruct: OK
+hasResults: OK
+
+group        druglike  seizure(primary/title)  onc in conditions  multi-condition
+Dravet             44               27 ( 61%)            0 (  0%)         23 ( 52%)  []
+LGS                43               32 ( 74%)            0 (  0%)         22 ( 51%)  []
+TSC                62               22 ( 35%)            5 (  8%)         41 ( 66%)  [('NCT01690871', ['Malignant PEComa (Perivascular Epithelioid Cell Tumors)']), ('NCT07369505', ['Breast Cancer Metastatic', 'Renal Cell Carcinoma (RCC)', 'Neuroendocrine Tumors'])]
+CDKL5               7                7 (100%)            0 (  0%)          5 ( 71%)  []
+Down               73                2 (  3%)            7 ( 10%)         39 ( 53%)  [('NCT03286634', ['Down Syndrome', 'Acute Lymphoblastic Leukemia', 'Childhood Cancer']), ('NCT01190930', ['Acute Lymphoblastic Leukemia', 'Adult B Lymphoblastic Lymphoma', 'Ann Arbor Stage I B Lymphoblastic Lymphoma'])]
+PraderWilli        71                0 (  0%)            0 (  0%)         19 ( 27%)  []
+ASD               446                5 (  1%)            3 (  1%)        162 ( 36%)  [('NCT07218575', ["Cowden's Disease", "Cowden's Syndrome", 'Lhermitte-Duclos Disease']), ('NCT02991807', ['PTEN Gene Mutation', 'PTEN Hamartoma Tumor Syndrome'])]
+ADHD              679                4 (  1%)            0 (  0%)        185 ( 27%)  []
+FragileX           72                0 (  0%)            0 (  0%)         18 ( 25%)  []
+Rett               47                2 (  4%)            0 (  0%)          4 (  9%)  []

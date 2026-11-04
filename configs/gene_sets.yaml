@@ -1,0 +1,27 @@
+# Published gene lists, frozen at publication, for sensitivity runs only. They never act as seeds in a primary run.
+#
+# Each file is curation/frozen_gene_lists/<file>, with gene_symbol and gene_id columns, copied from a paper's own table
+# by column flag, and checked against the count the paper reports. See curation/frozen_gene_lists/README.md.
+# A list reaches a backtest fold only if the cutoff is on or after its publication date, so these dates matter.
+
+gene_sets:
+  fu_2022_fdr001:
+    group: ASD
+    file: fu_2022_fdr001.csv
+    published: 2022-08-18
+    citation: "Fu JM et al. Nat Genet 2022;54:1320-1331. doi:10.1038/s41588-022-01104-0. TADA-ASD FDR <= 0.001."
+  fu_2022_fdr05:
+    group: ASD
+    file: fu_2022_fdr05.csv
+    published: 2022-08-18
+    citation: "Fu JM et al. Nat Genet 2022;54:1320-1331. doi:10.1038/s41588-022-01104-0. TADA-ASD FDR <= 0.05."
+  satterstrom_2020:
+    group: ASD
+    file: satterstrom_2020.csv
+    published: 2020-02-06
+    citation: "Satterstrom FK et al. Cell 2020;180:568-584. doi:10.1016/j.cell.2019.12.036. TADA FDR <= 0.1. Taken from the Satterstrom102 column of Fu 2022 Supplementary Table 11."
+  demontis_2023:
+    group: ADHD
+    file: demontis_2023.csv
+    published: 2023-02-02
+    citation: "Demontis D et al. Nat Genet 2023;55:198-208. doi:10.1038/s41588-022-01285-8. Supplementary Table 7, 76 genes mapped by credible sets at 27 loci."

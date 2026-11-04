@@ -1,0 +1,160 @@
+group            apiHits  strict  drugLk supOnly   Ph2+   Ph3+  stop   why   res  child
+ASD                 1897    1844     446      66    323    120    55    49   152    382
+ADHD                1626    1521     679      66    562    435    57    50   285    431
+ID_DD               2874     452      70       8     46     28     5     3    13     53
+NDD_generic         4461     234      46       9     30     16     0     0     6     41
+Tourette_Tic         240     216      82       5     63     29    17    15    37     60
+FragileX              94      94      72       4     56     17     9     8    22     46
+Rett                  67      67      47       4     40     18     7     7    14     44
+Angelman              30      30      26       1     18      9     5     5     8     25
+PhelanMcDermid        17      15      12       1     10      2     0     0     5     12
+PraderWilli          110     107      71       4     59     33    19    17    23     57
+Down                 310     294      73       7     53     21    11    11    21     44
+TSC                   88      78      62       1     56     25     8     7    28     44
+Dravet                65      49      44       1     40     25    10    10    18     40
+LGS                   56      54      43       1     38     30    10    10    20     39
+CDKL5                 65      10       7       1      7      3     0     0     3      7
+22q11                 31      30      19       1     11      2     4     4     9     17
+Williams              12      12       6       0      5      2     0     0     2      6
+DCD                   58      46       1       0      0      0     0     0     0      1
+Learning             135     294      25       5     16     12     1     1     8     20
+Language             157     145       9       1      8      1     0     0     0      7
+FASD                  61      59       7       4      5      2     0     0     3      6
+
+unique strict NDD interventional: 5051  drug-like: 1691
+purpose: [('TREATMENT', 1474), ('BASIC_SCIENCE', 72), ('OTHER', 46), ('DIAGNOSTIC', 34), ('PREVENTION', 24), (None, 15), ('SUPPORTIVE_CARE', 13), ('HEALTH_SERVICES_RESEARCH', 11)]
+status: [('COMPLETED', 1105), ('RECRUITING', 142), ('TERMINATED', 136), ('UNKNOWN', 126), ('WITHDRAWN', 65), ('ACTIVE_NOT_RECRUITING', 56), ('NOT_YET_RECRUITING', 45), ('ENROLLING_BY_INVITATION', 10)]
+phases: [(('PHASE2',), 467), (('PHASE3',), 406), (('PHASE4',), 299), (('NA',), 179), (('PHASE1',), 157), (('PHASE1', 'PHASE2'), 84), (('PHASE2', 'PHASE3'), 64), (('EARLY_PHASE1',), 35)]
+drug-like trials matching >1 NDD group: 107
+drug-like intervention roles: [('experimental', 1564), ('comparator_only', 409), ('no_arm_info', 167), ('other_arm', 62)]
+comparator-labelled placebo-ish interventions: 814
+
+OT drug dictionary keys: 102365 ambiguous: 2435 drugs: 17380
+drugs with >=1 mechanism target: 4178
+
+naive resolver over drug-like mentions: 2202
+  T1_exact           1192  54.1%
+  T2_cleaned          351  15.9%
+  T3_combo_split       82   3.7%
+  T4_otherNames       111   5.0%
+  T5_trial_mesh        82   3.7%
+  unresolved          384  17.4%
+unique strings: 1303 {'T1_exact': '33.2%', 'T2_cleaned': '21.6%', 'T3_combo_split': '6.0%', 'T4_otherNames': '7.7%', 'T5_trial_mesh': '5.4%', 'unresolved': '26.1%'}
+top unresolved: ['nti164 (4)', 'gtx-102 (4)', 'cm-at (4)', 'tsha-102 (3)', 'nfc-1 (3)', 'etx101 (3)', 'zyn002 - cannabidiol transdermal gel (2)', 'trichuris suis ova (2)', 'stimulant therapy (2)', 'stimulant (2)', 'solriamfetol dose b (2)', 'solriamfetol dose a (2)', 'ro7248824 (2)', 'rhodiola (2)', 'rb001 (2)', 'moviprep (2)', 'ml-004 (ir)/(er) tablet (2)', 'metadoxine (mg01ci) (2)', 'lcpufa oil supplement (2)', 'kp415 oral capsule (2)', 'jns001 (2)', 'jag201 (2)', 'hct-msc infusion (2)', 'genetic analysis (2)', 'e2020-donepezil hydrochloride (2)', 'cultured thymus tissue for implantation (ctti) (2)', 'cultured allogeneic adult umbilical cord or placental derived mesenchymal stem cells (2)', 'cth120 (2)', 'csti-500 (2)', 'cns stimulant (2)', 'cariprazine flexible dose (2)', 'bp22042013 (2)', 'bmb-101 (2)', 'blood samples (2)', 'zx008 0.2 or 0.8 mg/kg/day (1)', 'zentiva (1)', 'yigansan (1)', 'ycj-01 full spectrum cannbis extract (1)', 'xylitol chewing gum (1)', 'wjmsc (1)', 'wide-spectrum nutritional supplement (1)', 'whole-exome sequencing (1)', 'whole genome sequencing (1)', 'washed microbiota transplantation (1)', 'vynt-0126 (1)']
+random-ish unresolved: ['huc-msc-exos nasal spray', 'hld100-e', 'hld100-c', 'hld100-b', 'high dose of mrm-3379', 'high dose ard-501', 'hg204', 'hematopoietic stem cell transplant (hsct)', 'hct-msc', 'hbmmsc', "gong's mobilization", 'gnr-055 3.0 mg/kg', 'gnr-055 2.0 mg/kg', 'gnr-055 1.0-2.0-3.0 mg/kg', 'glyti-m', 'glwl-01', 'glucagon-like peptide-1 receptor agonist：semaglutide', 'genome-wide analyses', 'genetic test', 'general sevoflurane anaesthesia', 'gcb-002', 'gammaplex 5%', 'follow-up study of the treated cohort', 'fmt protocol', 'flavored liquid or liquid supplemental melatonin', 'fen164', 'fecal microbiota transplant (fmt)', 'fecal microbiota transplant', 'fda approved medications for adhd', 'fast release melatonin (fr mlt)']
+
+resolved parent drugs: 355; with mechanism target: 237 (66.8%)
+most-trialled resolved drugs WITHOUT mechanism: [('ACETYLCYSTEINE', 13), ('FOLINIC ACID', 10), ('SODIUM CHLORIDE', 9), ('MINOCYCLINE', 9), ('TROFINETIDE', 7), ('VANCOMYCIN', 6), ('LEUCOVORIN', 5), ('OMEGA-3-ACID ETHYL ESTERS', 5), ('CYCLOSERINE', 5), ('NNZ-2591', 5), ('BASMISANIL', 4), ('CANNABIDIVARIN', 4), ('PEGASPARGASE', 4), ('BEXICASERIN', 4), ('LEVOCARNITINE', 4), ('CARISBAMATE', 4), ('AUTOLOGOUS CORD BLOOD', 4), ('GLUTATHIONE', 4), ('CYANOCOBALAMIN', 3), ('DENATONIUM', 3), ('BLARCAMESINE', 3), ('ASPARAGINASE ERWINIA CHRYSANTHEMI', 3), ('CHOLINE BITARTRATE', 3), ('SOLRIAMFETOL', 3), ('CYCLOPHOSPHAMIDE ANHYDROUS', 3), ('ZINC CHLORIDE', 3), ('ALOGABAT', 3), ('FASORACETAM', 3), ('CLEMIZOLE', 3), ('SULFORAPHANE', 3)]
+drug-like NDD trials: 1691; >=1 resolved drug: 1394; >=1 resolved drug with mechanism: 1210
+
+OT CT.gov-derived reports: 230989
+drug-like NDD trials present in OT clinical_report: 1622 / 1691 (95.9%)
+OT drug entries, role in the CT.gov record: {'name_not_matched': '968 (47.9%)', 'experimental': '759 (37.6%)', 'comparator_only': '169 (8.4%)', 'no_arm_info': '105 (5.2%)', 'other_arm': '19 (0.9%)'}
+trial-drug pairs on shared trials: naive=1633 OT=1755 agree=1460
+in naive not OT: [('DEXTROAMPHETAMINE', 17), ('LISDEXAMFETAMINE', 10), ('SODIUM CHLORIDE', 9), ('ROSIGLITAZONE', 8), ('AMPHETAMINE', 8), ('EVEROLIMUS', 6), ('METHYLPHENIDATE', 6), ('DEXAMETHASONE PHOSPHORIC ACID', 5), ('FOLINIC ACID', 5), ('AZATHIOPRINE', 4), ('BEXICASERIN', 3), ('OMEGA-3-ACID ETHYL ESTERS', 3), ('ZINC CHLORIDE', 3), ('SECRETIN SYNTHETIC HUMAN', 3), ('CLEMIZOLE', 3)]
+in OT not naive: [('METHYLPHENIDATE', 23), ('AMPHETAMINE', 19), ('CANNABIDIOL', 10), ('DRONABINOL', 10), ('DEXTROAMPHETAMINE', 9), ('(+/-)NICOTINE', 8), ('METFORMIN', 8), ('OMEGA-3 FATTY ACIDS', 6), ('ATOMOXETINE', 5), ('NABIXIMOLS', 5), ('MELATONIN', 5), ('LEUCOVORIN', 5), ('SIROLIMUS', 4), ('CHYMOTRYPSIN', 4), ('CARNITINE', 4)]
+stop-reason categories on NDD drug-like trials: [('Business_Administrative', 50), ('Insufficient_Enrollment', 50), ('Negative', 24), ('Covid19', 13), ('Another_Study', 13), ('Logistics_Resources', 13), ('Invalid_Reason', 11), ('Study_Design', 9), ('Regulatory', 8), ('Study_Staff_Moved', 6), ('Uncategorised', 2), ('Safety_Sideeffects', 1), ('No_Context', 1)]
+
+--- clinical_indication stage counts per NDD group
+  ASD              drugs= 135 approval=  4 ph3= 26 :: ['ARIPIPRAZOLE', 'MELATONIN', 'OXYTOCIN', 'RISPERIDONE']
+  ADHD             drugs= 119 approval= 43 ph3= 18 :: ['ACETYLCARNITINE', 'ADRAFINIL', 'ALTROPANE', 'AMPHETAMINE', 'ANIRACETAM', 'ARMODAFINIL', 'ATOMOXETINE', 'CAFFEINE', 'CHEMBL2142890', 'CITICOLINE', 'CLONIDINE', 'DASOTRALINE', 'DESIPRAMINE', 'DEXMETHYLPHENIDATE', 'DEXTROAMPHETAMINE', 'FENCAMFAMIN', 'FENETHYLLINE', 'FENOZOLONE', 'FIPEXIDE', 'GUANFACINE', 'IDEBENONE', 'LINOPIRDINE', 'LISDEXAMFETAMINE', 'MEBICAR', 'MECLOFENOXATE', 'METHAMPHETAMINE', 'METHYLPHENIDATE', 'MODAFINIL']
+  ID               drugs=  17 approval=  0 ph3=  5 :: []
+  GDD              drugs=   5 approval=  0 ph3=  2 :: []
+  Tourette         drugs=  33 approval=  3 ph3=  6 :: ['ARIPIPRAZOLE', 'HALOPERIDOL', 'PIMOZIDE']
+  FragileX         drugs=  30 approval=  0 ph3=  5 :: []
+  Rett             drugs=  21 approval=  1 ph3=  5 :: ['TROFINETIDE']
+  Angelman         drugs=  14 approval=  0 ph3=  3 :: []
+  PhelanMcDermid   drugs=   6 approval=  0 ph3=  2 :: []
+  PraderWilli      drugs=  21 approval=  1 ph3= 11 :: ['SOMATROPIN']
+  Down             drugs=  19 approval=  0 ph3=  6 :: []
+  TSC              drugs=  12 approval=  2 ph3=  3 :: ['EVEROLIMUS', 'SIROLIMUS']
+  Dravet           drugs=  10 approval=  3 ph3=  5 :: ['CANNABIDIOL', 'FENFLURAMINE', 'STIRIPENTOL']
+  LGS              drugs=  11 approval=  5 ph3=  6 :: ['CANNABIDIOL', 'CLOBAZAM', 'LAMOTRIGINE', 'RUFINAMIDE', 'TOPIRAMATE']
+  CDKL5            drugs=   2 approval=  0 ph3=  1 :: []
+  22q11            drugs=   6 approval=  0 ph3=  0 :: []
+  Williams         drugs=   2 approval=  0 ph3=  0 :: []
+  Dyslexia         drugs=   0 approval=  0 ph3=  0 :: []
+
+--- provenance of NDD APPROVAL records
+  ASD: [('DailyMed', 146), ('ClinicalTrials.gov', 58), ('FDA', 1), ('PMDA', 1), ('TTD', 1), ('EMA Human Drugs', 1)]
+     RISPERIDONE: {'DailyMed': 124, 'ClinicalTrials.gov': 5}
+     ARIPIPRAZOLE: {'DailyMed': 22, 'FDA': 1, 'ClinicalTrials.gov': 18, 'PMDA': 1}
+     OXYTOCIN: {'TTD': 1, 'ClinicalTrials.gov': 34}
+     MELATONIN: {'EMA Human Drugs': 1, 'ClinicalTrials.gov': 1}
+  ADHD: [('ClinicalTrials.gov', 504), ('DailyMed', 74), ('ATC', 36), ('TTD', 18), ('PMDA', 5), ('EMA Human Drugs', 3)]
+  Rett: [('ClinicalTrials.gov', 6), ('TTD', 1), ('FDA', 1), ('EMA Human Drugs', 1), ('USAN', 1)]
+     TROFINETIDE: {'TTD': 1, 'FDA': 1, 'EMA Human Drugs': 1, 'ClinicalTrials.gov': 6, 'USAN': 1}
+  FragileX: []
+  Tourette: [('ClinicalTrials.gov', 10), ('DailyMed', 4)]
+  Dravet: [('ClinicalTrials.gov', 19), ('TTD', 3), ('PMDA', 2)]
+  TSC: [('ClinicalTrials.gov', 19), ('PMDA', 2), ('EMA Human Drugs', 2), ('DailyMed', 1)]
+
+--- repurposing events via OT reports with start dates
+distinct (drug, NDD-group) pairs with dated trial evidence: 461
+...of which the drug was already in a non-NDD trial earlier (repurposing-type events): 402
+  T=2014: post-T repurposing pairs=186, with mechanism=142; top groups [('ASD', 49), ('FragileX', 14), ('ID', 11), ('Down', 11), ('Rett', 8)]
+  T=2016: post-T repurposing pairs=151, with mechanism=113; top groups [('ASD', 42), ('FragileX', 11), ('Down', 10), ('ID', 9), ('ADHD', 7)]
+  T=2018: post-T repurposing pairs=112, with mechanism=84; top groups [('ASD', 33), ('ID', 9), ('Down', 9), ('Rett', 6), ('FragileX', 6)]
+  T=2019: post-T repurposing pairs=93, with mechanism=73; top groups [('ASD', 29), ('ID', 9), ('Down', 9), ('FragileX', 6), ('ADHD', 4)]
+  T=2020: post-T repurposing pairs=78, with mechanism=61; top groups [('ASD', 26), ('Down', 7), ('FragileX', 6), ('ID', 5), ('ADHD', 4)]
+  T=2021: post-T repurposing pairs=68, with mechanism=56; top groups [('ASD', 25), ('Down', 7), ('FragileX', 5), ('ID', 4), ('Rett', 4)]
+  T=2022: post-T repurposing pairs=50, with mechanism=43; top groups [('ASD', 21), ('Down', 7), ('ID', 4), ('Rett', 4), ('FragileX', 2)]
+  T=2023: post-T repurposing pairs=32, with mechanism=27; top groups [('ASD', 12), ('Down', 5), ('Rett', 3), ('TSC', 2), ('ID', 2)]
+  T=2024: post-T repurposing pairs=24, with mechanism=21; top groups [('ASD', 9), ('Down', 5), ('Rett', 3), ('PraderWilli', 1), ('ID', 1)]
+
+harmonic re-implementation vs OT overall on ASD: median abs err=0.00000, p95=0.00009
+
+--- seeds per group
+group               all  noClin geno>=.5 curated>=.5  clinDriven@top100 hasDrugT
+ASD                4940    4873      201         149                 11       21
+ADHD               3547    3525      209          17                 13        3
+ID                 3972    3949      573         573                  0       82
+GDD                2946    2945      281         281                  0       44
+NDD_generic        9720    9634     1186        1144                  0      141
+Tourette            551     509       15           2                 48        0
+FragileX           1413    1337        5           5                 89        0
+Rett               1393    1354        6           6                 29        2
+Angelman           1352    1347        7           7                  4        1
+PhelanMcDermid      581     575        1           1                  6        0
+PraderWilli        1000     964        6           6                 51        0
+Down               4184    4169        4           4                 31        1
+TSC                1417    1408        4           4                 12        1
+Dravet             1182    1094        9           9                 85        4
+LGS                1023    1003       10          10                 44        4
+CDKL5               373     369        4           4                  4        2
+22q11              1637    1633        5           5                  2        0
+Williams            773     771        2           2                  3        1
+Dyslexia            339     339        8           2                  0        0
+
+--- leak demo: rank among mechanism-annotated drugs (1 = top), scoring drug by max target association
+  ASD      risperidone          with_clinical rank=    1  without_clinical rank=  122  of 4178 | [('DRD2', 0.723), ('HTR2A', 0.617), ('HTR2C', 0.617)]
+  ASD      aripiprazole         with_clinical rank=    1  without_clinical rank=  122  of 4178 | [('DRD2', 0.723), ('HTR1A', 0.638), ('HTR2A', 0.617)]
+  ADHD     methylphenidate      with_clinical rank=    1  without_clinical rank=  684  of 4178 | [('SLC6A3', 0.636), ('SLC6A2', 0.631)]
+  ADHD     atomoxetine          with_clinical rank=   27  without_clinical rank=  761  of 4178 | [('SLC6A2', 0.631)]
+  ADHD     guanfacine           with_clinical rank=   63  without_clinical rank= 1049  of 4178 | [('ADRA2A', 0.611), ('ADRA2C', 0.601), ('ADRA2B', 0.599)]
+  ADHD     clonidine            with_clinical rank=   63  without_clinical rank= 1049  of 4178 | [('ADRA2A', 0.611), ('ADRA2C', 0.601), ('ADRA2B', 0.599)]
+  ADHD     viloxazine           with_clinical rank=   27  without_clinical rank=  761  of 4178 | [('SLC6A2', 0.631)]
+  ADHD     dexmethylphenidate   with_clinical rank=    1  without_clinical rank=  684  of 4178 | [('SLC6A3', 0.636), ('SLC6A2', 0.631)]
+  ADHD     lisdexamfetamine     with_clinical rank=    1  without_clinical rank=  684  of 4178 | [('SLC6A3', 0.636), ('SLC6A2', 0.631), ('SLC18A2', 0.608)]
+  Tourette haloperidol          with_clinical rank=    1  without_clinical rank=   34  of 4178 | [('DRD2', 0.647), ('HTR2A', 0.57), ('DRD3', 0.535)]
+  Tourette pimozide             with_clinical rank=    1  without_clinical rank=   34  of 4178 | [('DRD2', 0.647), ('HTR2A', 0.57), ('DRD3', 0.535)]
+  Tourette aripiprazole         with_clinical rank=    1  without_clinical rank=   34  of 4178 | [('DRD2', 0.647), ('HTR2A', 0.57), ('HTR1A', 0.508)]
+  Rett     trofinetide          with_clinical rank= 1874  without_clinical rank= 1780  of 4178 | []
+  Dravet   stiripentol          with_clinical rank= 1273  without_clinical rank= 1273  of 4178 | []
+  Dravet   fenfluramine         with_clinical rank=   53  without_clinical rank=  466  of 4178 | [('SIGMAR1', 0.58), ('HTR2C', 0.578), ('HTR1D', 0.568)]
+  Dravet   cannabidiol          with_clinical rank=   96  without_clinical rank= 1040  of 4178 | [('CNR1', 0.527)]
+  TSC      everolimus           with_clinical rank=    1  without_clinical rank= 1746  of 4178 | [('FKBP1A', 0.573)]
+  TSC      cannabidiol          with_clinical rank=   11  without_clinical rank= 1100  of 4178 | [('CNR1', 0.327)]
+
+--- global baselines against APPROVAL indications
+candidate universe (drugs with >=1 CT.gov report): 8608
+diseases evaluated (>=5 approved drugs in universe): 401
+disease-blind popularity (own-disease trials removed): mean AUROC=0.796 median=0.808; mean AP=0.024; base rate approx 0.0021
+trial-edge lookup recall of approved pairs (same disease ID): mean=0.551 median=0.600
+
+--- direction coverage for curated seed genes
+curated seeds (union): 1378  with Gene2Phenotype directionOnTarget: 666
+seeds that are direct, signed drug targets: 166 ; plus G2P direction: 61
+mechanism rows with mappable sign: 5609/6092 = 92.1%
+
+wrote <scratchpad>/probe_results.json

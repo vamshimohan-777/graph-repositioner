@@ -1,0 +1,3 @@
+# Manual condition mention mappings in SSSOM form. These always win over computed mappings.
+# object_id is a disease ID as used by Open Targets, or gr:not_a_disease.
+subject_label	predicate_id	object_id	mapping_justification	author_label	comment
